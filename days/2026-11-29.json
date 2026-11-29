@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "name": "Corolla H2 Concept",
+  "year": 2021,
+  "maker": "Toyota",
+  "country": "Japan",
+  "class": "touring",
+  "hook": "Toyota's first hydrogen-burning race car spent about half of its first 24-hour race standing still, and it still saw the flag.",
+  "story": "Picture Fuji Speedway in May 2021. The Super Taikyu 24 Hours is about to start. On the grid, among the big GT cars, sits a small Corolla hatchback. Under the bonnet is the turbocharged three-cylinder from the GR Yaris. But this one does not drink petrol. It burns hydrogen, stored in tanks where the back seat used to be. Nobody in the team is talking about winning. They only want to reach the end. It turns into a very long day. The car pulls off to refuel 35 times, at a special station set up beside the pit lane. Repairs and checks eat up another eight hours. Altogether it spends roughly twelve of the twenty-four hours not moving. Kamui Kobayashi, once a Formula One driver, takes the start. Toyota's own president, Akio Toyoda, takes turns at the wheel too, racing as Morizo. Then the clock runs out, and the little Corolla is still running. It has done 358 laps. Kobayashi says it felt \"like a win in the old days.\"",
+  "description": "The Corolla H2 Concept was a Corolla Sport hatchback that ORC Rookie Racing turned into a rolling test of hydrogen combustion. Its G16E-GTS engine, the 1.6-litre turbocharged three-cylinder shared with the GR Yaris, was modified to inject compressed hydrogen from four tanks in the rear. It ran in Super Taikyu's ST-Q class for development cars, first at the 2021 Fuji 24 Hours. Output there was more than 10 percent down on petrol, a gap Toyota closed later that year.",
+  "stats": [
+    { "label": "Engine", "value": "1.6 L turbo inline-3 (G16E-GTS)" },
+    { "label": "Fuel", "value": "Compressed hydrogen, four tanks" },
+    { "label": "Debut", "value": "Fuji 24 Hours, 21–23 May 2021" },
+    { "label": "Distance", "value": "358 laps (1,634 km)" },
+    { "label": "Refuelling stops", "value": "35" },
+    { "label": "Time in the pits", "value": "12 h 6 min" },
+    { "label": "Class", "value": "Super Taikyu ST-Q" }
+  ],
+  "photos": [],
+  "photoQuery": "Toyota Corolla H2",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "w": "#f2f2f2",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "y": "#ffe08a",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "................",
+      "....wwwwwwww....",
+      "...ywwkkkkwwy...",
+      ".kkwwwwwwwwwwkk.",
+      ".kkwwwaaaawwwkk.",
+      ".kkwwwaaaawwwkk.",
+      "..wwwwaaaawwww..",
+      "..wwbbbbbbbbww..",
+      "..wbbbbbbbbbbw..",
+      "..wwkkkkkkkkww..",
+      "..wwkkllllkkww..",
+      "..wwkkllllkkww..",
+      "..wwkkkkkkkkww..",
+      "..wwbbbbbbbbww..",
+      "..aawwwwwwwwaa..",
+      ".kkaawwwwwwaakk.",
+      ".kkwwwwwwwwwwkk.",
+      ".kkwwwwwwwwwwkk.",
+      "..wwwwwwwwwwww..",
+      "..rrwwwaawwwrr..",
+      "..kkkkkkkkkkkk..",
+      "...kkkkkkkkkk...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#1f5fae",
+    "grip": 0.5,
+    "baseSpeed": 0.95,
+    "curve": 0.6
+  },
+  "sources": [
+    "https://www.autoblog.com/2021/06/07/toyota-hydrogen-combustion-race-car",
+    "https://toyotatimes.jp/en/report/hpe_challenge_2021/189.html",
+    "https://au.motorsport.com/super-taikyu/news/kobayashi-hydrogen-toyota-fuji-finish/6516825/",
+    "https://media.toyota.co.uk/toyota-showcases-experimental-hydrogen-powered-gr-yaris/"
+  ]
+}
