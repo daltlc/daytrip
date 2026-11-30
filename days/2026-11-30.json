@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-30",
+  "name": "Z GT500",
+  "year": 2022,
+  "maker": "Nissan",
+  "country": "Japan",
+  "class": "jdm",
+  "hook": "The car that ended the GT-R's reign in Japan's top GT class won the title in its first season, just as the GT-R had.",
+  "story": "Here is a neat circle. From 2004 to 2007, Nissan raced a Z in GT500, the top class of Japan's Super GT. It took the title in its first year. In 2008 the GT-R replaced it. It took the title in its first year too. Then it stayed, season after season, until the end of 2021. That December, at Fuji, Nissan and Nismo pulled the cover off its successor. It was a Z again, shaped like the new road car, with a two-litre turbo four under that long bonnet, as the rules demand. The opening race, at Okayama, went to a Toyota. But the wins came. By the finale at Motegi, two Zs were fighting each other for the crown. Team Impul's blue Calsonic car, shared by Kazuki Hiramine and Bertrand Baguette, crossed the line second. That was enough. Nissan had its first GT500 title in seven years. And for the third time running, a new Nissan had won the championship at the first attempt.",
+  "description": "The Nissan Z GT500 is the racer Nissan and its motorsport arm Nismo built for the GT500 class of Super GT, styled on the seventh-generation Z road car. It replaced the GT-R GT500, which had raced since 2008. Under shared class rules it uses a 2.0-litre turbocharged four-cylinder, rated at around 485 kW, driving the rear wheels through a six-speed gearbox. It won three races and the title in 2022, ending a seven-year championship drought for the brand.",
+  "stats": [
+    {
+      "label": "Engine",
+      "value": "2.0 L turbo inline-4"
+    },
+    {
+      "label": "Power",
+      "value": "About 485 kW (650 hp)"
+    },
+    {
+      "label": "Gearbox",
+      "value": "6-speed"
+    },
+    {
+      "label": "Drivetrain",
+      "value": "Rear-wheel drive"
+    },
+    {
+      "label": "Revealed",
+      "value": "Fuji, December 2021"
+    },
+    {
+      "label": "2022 wins",
+      "value": "3"
+    },
+    {
+      "label": "Title",
+      "value": "2022 GT500 (#12 Calsonic Impul Z)"
+    }
+  ],
+  "photos": [],
+  "photoQuery": "Nissan Z GT500",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "w": "#f2f3f5",
+      "k": "#0a0b0f",
+      "d": "#23262c",
+      "b": "#8fd3ff",
+      "y": "#ffe08a",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "...dddddddddd...",
+      "....aaaaaaaa....",
+      "...yaaaaaaaay...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaawaaaawaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaawwaaaa...",
+      "...aaaawwaaaa...",
+      "...aaaaaaaaaa...",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..aallllllllaa..",
+      "..aallwwwwllaa..",
+      "..aallwwwwllaa..",
+      "..aallllllllaa..",
+      ".kkaabbbbbbaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaaaaaaaa...",
+      "..rraaaaaaaarr..",
+      "...dddddddddd...",
+      "...d........d...",
+      "...dddddddddd...",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#2b8ad8",
+    "grip": 0.6,
+    "baseSpeed": 1.15,
+    "curve": 0.6,
+    "gears": 6
+  },
+  "sources": [
+    "https://www.carexpert.com.au/car-news/2022-nissan-z-gt500-racer-to-replace-gt-r-in-super-gt-series",
+    "https://www.autosport.com/supergt/news/nissan-reveals-new-super-gt-car-as-replacement-for-gt-r/6852831/",
+    "https://www.autosport.com/supergt/news/motegi-super-gt-impul-ends-nissans-title-drought-in-dramatic-finale/10395741/",
+    "https://nissan.com.my/calsonic-impul-z-becomes-gt-series-champion-with-2nd-place-finish-at-motegi/"
+  ]
+}

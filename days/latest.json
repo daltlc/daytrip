@@ -1,75 +1,98 @@
 {
-  "date": "2026-11-29",
-  "name": "Corolla H2 Concept",
-  "year": 2021,
-  "maker": "Toyota",
+  "date": "2026-11-30",
+  "name": "Z GT500",
+  "year": 2022,
+  "maker": "Nissan",
   "country": "Japan",
-  "class": "touring",
-  "hook": "Toyota's first hydrogen-burning race car spent about half of its first 24-hour race standing still, and it still saw the flag.",
-  "story": "Picture Fuji Speedway in May 2021. The Super Taikyu 24 Hours is about to start. On the grid, among the big GT cars, sits a small Corolla hatchback. Under the bonnet is the turbocharged three-cylinder from the GR Yaris. But this one does not drink petrol. It burns hydrogen, stored in tanks where the back seat used to be. Nobody in the team is talking about winning. They only want to reach the end. It turns into a very long day. The car pulls off to refuel 35 times, at a special station set up beside the pit lane. Repairs and checks eat up another eight hours. Altogether it spends roughly twelve of the twenty-four hours not moving. Kamui Kobayashi, once a Formula One driver, takes the start. Toyota's own president, Akio Toyoda, takes turns at the wheel too, racing as Morizo. Then the clock runs out, and the little Corolla is still running. It has done 358 laps. Kobayashi says it felt \"like a win in the old days.\"",
-  "description": "The Corolla H2 Concept was a Corolla Sport hatchback that ORC Rookie Racing turned into a rolling test of hydrogen combustion. Its G16E-GTS engine, the 1.6-litre turbocharged three-cylinder shared with the GR Yaris, was modified to inject compressed hydrogen from four tanks in the rear. It ran in Super Taikyu's ST-Q class for development cars, first at the 2021 Fuji 24 Hours. Output there was more than 10 percent down on petrol, a gap Toyota closed later that year.",
+  "class": "jdm",
+  "hook": "The car that ended the GT-R's reign in Japan's top GT class won the title in its first season, just as the GT-R had.",
+  "story": "Here is a neat circle. From 2004 to 2007, Nissan raced a Z in GT500, the top class of Japan's Super GT. It took the title in its first year. In 2008 the GT-R replaced it. It took the title in its first year too. Then it stayed, season after season, until the end of 2021. That December, at Fuji, Nissan and Nismo pulled the cover off its successor. It was a Z again, shaped like the new road car, with a two-litre turbo four under that long bonnet, as the rules demand. The opening race, at Okayama, went to a Toyota. But the wins came. By the finale at Motegi, two Zs were fighting each other for the crown. Team Impul's blue Calsonic car, shared by Kazuki Hiramine and Bertrand Baguette, crossed the line second. That was enough. Nissan had its first GT500 title in seven years. And for the third time running, a new Nissan had won the championship at the first attempt.",
+  "description": "The Nissan Z GT500 is the racer Nissan and its motorsport arm Nismo built for the GT500 class of Super GT, styled on the seventh-generation Z road car. It replaced the GT-R GT500, which had raced since 2008. Under shared class rules it uses a 2.0-litre turbocharged four-cylinder, rated at around 485 kW, driving the rear wheels through a six-speed gearbox. It won three races and the title in 2022, ending a seven-year championship drought for the brand.",
   "stats": [
-    { "label": "Engine", "value": "1.6 L turbo inline-3 (G16E-GTS)" },
-    { "label": "Fuel", "value": "Compressed hydrogen, four tanks" },
-    { "label": "Debut", "value": "Fuji 24 Hours, 21–23 May 2021" },
-    { "label": "Distance", "value": "358 laps (1,634 km)" },
-    { "label": "Refuelling stops", "value": "35" },
-    { "label": "Time in the pits", "value": "12 h 6 min" },
-    { "label": "Class", "value": "Super Taikyu ST-Q" }
+    {
+      "label": "Engine",
+      "value": "2.0 L turbo inline-4"
+    },
+    {
+      "label": "Power",
+      "value": "About 485 kW (650 hp)"
+    },
+    {
+      "label": "Gearbox",
+      "value": "6-speed"
+    },
+    {
+      "label": "Drivetrain",
+      "value": "Rear-wheel drive"
+    },
+    {
+      "label": "Revealed",
+      "value": "Fuji, December 2021"
+    },
+    {
+      "label": "2022 wins",
+      "value": "3"
+    },
+    {
+      "label": "Title",
+      "value": "2022 GT500 (#12 Calsonic Impul Z)"
+    }
   ],
   "photos": [],
-  "photoQuery": "Toyota Corolla H2",
+  "photoQuery": "Nissan Z GT500",
   "sprite": {
     "w": 16,
     "h": 24,
     "palette": {
       "a": "ACCENT",
       "l": "ACCENT_LIGHT",
-      "w": "#f2f2f2",
-      "k": "#111318",
+      "w": "#f2f3f5",
+      "k": "#0a0b0f",
+      "d": "#23262c",
       "b": "#8fd3ff",
       "y": "#ffe08a",
       "r": "#ff3b3b"
     },
     "rows": [
-      "................",
-      "....wwwwwwww....",
-      "...ywwkkkkwwy...",
-      ".kkwwwwwwwwwwkk.",
-      ".kkwwwaaaawwwkk.",
-      ".kkwwwaaaawwwkk.",
-      "..wwwwaaaawwww..",
-      "..wwbbbbbbbbww..",
-      "..wbbbbbbbbbbw..",
-      "..wwkkkkkkkkww..",
-      "..wwkkllllkkww..",
-      "..wwkkllllkkww..",
-      "..wwkkkkkkkkww..",
-      "..wwbbbbbbbbww..",
-      "..aawwwwwwwwaa..",
-      ".kkaawwwwwwaakk.",
-      ".kkwwwwwwwwwwkk.",
-      ".kkwwwwwwwwwwkk.",
-      "..wwwwwwwwwwww..",
-      "..rrwwwaawwwrr..",
-      "..kkkkkkkkkkkk..",
-      "...kkkkkkkkkk...",
-      "................",
+      "...dddddddddd...",
+      "....aaaaaaaa....",
+      "...yaaaaaaaay...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaawaaaawaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaawwaaaa...",
+      "...aaaawwaaaa...",
+      "...aaaaaaaaaa...",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..aallllllllaa..",
+      "..aallwwwwllaa..",
+      "..aallwwwwllaa..",
+      "..aallllllllaa..",
+      ".kkaabbbbbbaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaaaaaaaa...",
+      "..rraaaaaaaarr..",
+      "...dddddddddd...",
+      "...d........d...",
+      "...dddddddddd...",
       "................"
     ]
   },
   "game": {
     "obstacle": "tire",
     "scenery": "track",
-    "accent": "#1f5fae",
-    "grip": 0.5,
-    "baseSpeed": 0.95,
-    "curve": 0.6
+    "accent": "#2b8ad8",
+    "grip": 0.6,
+    "baseSpeed": 1.15,
+    "curve": 0.6,
+    "gears": 6
   },
   "sources": [
-    "https://www.autoblog.com/2021/06/07/toyota-hydrogen-combustion-race-car",
-    "https://toyotatimes.jp/en/report/hpe_challenge_2021/189.html",
-    "https://au.motorsport.com/super-taikyu/news/kobayashi-hydrogen-toyota-fuji-finish/6516825/",
-    "https://media.toyota.co.uk/toyota-showcases-experimental-hydrogen-powered-gr-yaris/"
+    "https://www.carexpert.com.au/car-news/2022-nissan-z-gt500-racer-to-replace-gt-r-in-super-gt-series",
+    "https://www.autosport.com/supergt/news/nissan-reveals-new-super-gt-car-as-replacement-for-gt-r/6852831/",
+    "https://www.autosport.com/supergt/news/motegi-super-gt-impul-ends-nissans-title-drought-in-dramatic-finale/10395741/",
+    "https://nissan.com.my/calsonic-impul-z-becomes-gt-series-champion-with-2nd-place-finish-at-motegi/"
   ]
 }
