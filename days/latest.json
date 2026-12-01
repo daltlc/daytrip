@@ -1,98 +1,73 @@
 {
-  "date": "2026-11-30",
-  "name": "Z GT500",
-  "year": 2022,
-  "maker": "Nissan",
-  "country": "Japan",
-  "class": "jdm",
-  "hook": "The car that ended the GT-R's reign in Japan's top GT class won the title in its first season, just as the GT-R had.",
-  "story": "Here is a neat circle. From 2004 to 2007, Nissan raced a Z in GT500, the top class of Japan's Super GT. It took the title in its first year. In 2008 the GT-R replaced it. It took the title in its first year too. Then it stayed, season after season, until the end of 2021. That December, at Fuji, Nissan and Nismo pulled the cover off its successor. It was a Z again, shaped like the new road car, with a two-litre turbo four under that long bonnet, as the rules demand. The opening race, at Okayama, went to a Toyota. But the wins came. By the finale at Motegi, two Zs were fighting each other for the crown. Team Impul's blue Calsonic car, shared by Kazuki Hiramine and Bertrand Baguette, crossed the line second. That was enough. Nissan had its first GT500 title in seven years. And for the third time running, a new Nissan had won the championship at the first attempt.",
-  "description": "The Nissan Z GT500 is the racer Nissan and its motorsport arm Nismo built for the GT500 class of Super GT, styled on the seventh-generation Z road car. It replaced the GT-R GT500, which had raced since 2008. Under shared class rules it uses a 2.0-litre turbocharged four-cylinder, rated at around 485 kW, driving the rear wheels through a six-speed gearbox. It won three races and the title in 2022, ending a seven-year championship drought for the brand.",
+  "date": "2026-12-01",
+  "name": "Vertigo",
+  "year": 1994,
+  "maker": "Gillet",
+  "country": "Belgium",
+  "class": "road",
+  "hook": "The quickest-accelerating road car in the 1994 Guinness book came not from Italy or Germany but from a tiny Belgian workshop.",
+  "story": "Think of the big names of the early 1990s. Ferrari. Porsche. Lamborghini. Factories, budgets, test tracks. Now think of one Belgian racing driver called Tony Gillet. He already knew this game. In January 1990 he took a specially modified Donkervoort, a light Dutch sports car, and set a record for a production car from standstill to 100 km/h. It took 3.85 seconds. Then he decided to build a car of his own. In January 1992 he wheeled the first Vertigo onto a stand at the Brussels Auto Show. It was small, low and light. Its chassis was carbon fibre and honeycomb, the kind of material Formula One teams used. In 1994 Gillet went back for the record. The Vertigo hit 100 km/h in 3.266 seconds, and the Guinness book wrote it down. Picture that. A small Belgian workshop had beaten every supercar maker at the one number everybody quotes. The giants have gone quicker since. But for a while, the fastest launch in the world came from Belgium.",
+  "description": "The Gillet Vertigo is a small, hand-built sports car from Gillet, the Belgian company that former racing driver Tony Gillet started in 1992. The first prototype was finished in 1991 and shown at the Brussels Auto Show in January 1992. Its chassis uses carbon fibre and honeycomb, a construction borrowed from Formula One, to stay stiff and light. In 1994 it set a Guinness record for road cars, 0–100 km/h in 3.266 seconds. Later versions raced in the Belgian GT championship and FIA GT.",
   "stats": [
-    {
-      "label": "Engine",
-      "value": "2.0 L turbo inline-4"
-    },
-    {
-      "label": "Power",
-      "value": "About 485 kW (650 hp)"
-    },
-    {
-      "label": "Gearbox",
-      "value": "6-speed"
-    },
-    {
-      "label": "Drivetrain",
-      "value": "Rear-wheel drive"
-    },
-    {
-      "label": "Revealed",
-      "value": "Fuji, December 2021"
-    },
-    {
-      "label": "2022 wins",
-      "value": "3"
-    },
-    {
-      "label": "Title",
-      "value": "2022 GT500 (#12 Calsonic Impul Z)"
-    }
+    { "label": "0–100 km/h", "value": "3.266 s (Guinness record, 1994)" },
+    { "label": "Chassis", "value": "Carbon fibre and honeycomb" },
+    { "label": "Debut", "value": "Brussels Auto Show, January 1992" },
+    { "label": "Builder", "value": "Gillet, Belgium (founded 1992)" },
+    { "label": "Founder's first record", "value": "3.85 s to 100 km/h, modified Donkervoort (1990)" },
+    { "label": "Racing", "value": "Belcar and FIA GT, from 1998" }
   ],
   "photos": [],
-  "photoQuery": "Nissan Z GT500",
+  "photoQuery": "Gillet Vertigo",
   "sprite": {
     "w": 16,
     "h": 24,
     "palette": {
       "a": "ACCENT",
       "l": "ACCENT_LIGHT",
-      "w": "#f2f3f5",
       "k": "#0a0b0f",
       "d": "#23262c",
       "b": "#8fd3ff",
-      "y": "#ffe08a",
+      "y": "#fff6d0",
       "r": "#ff3b3b"
     },
     "rows": [
-      "...dddddddddd...",
+      "................",
       "....aaaaaaaa....",
       "...yaaaaaaaay...",
       ".kkaaaaaaaaaakk.",
-      ".kkaawaaaawaakk.",
       ".kkaaaaaaaaaakk.",
-      "...aaaawwaaaa...",
-      "...aaaawwaaaa...",
-      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
       "..aabbbbbbbbaa..",
       "..abbbbbbbbbba..",
+      "..abbbbbbbbbba..",
+      "..aakkkkkkkkaa..",
       "..aallllllllaa..",
-      "..aallwwwwllaa..",
-      "..aallwwwwllaa..",
-      "..aallllllllaa..",
-      ".kkaabbbbbbaakk.",
+      "..alkkkkkkkkla..",
+      "..alddddddddla..",
+      "..alkkkkkkkkla..",
       ".kkaaaaaaaaaakk.",
       ".kkaaaaaaaaaakk.",
-      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
       "..rraaaaaaaarr..",
-      "...dddddddddd...",
-      "...d........d...",
-      "...dddddddddd...",
+      "...aaaaaaaaaa...",
+      "...kkkkkkkkkk...",
+      "................",
       "................"
     ]
   },
   "game": {
-    "obstacle": "tire",
+    "obstacle": "cone",
     "scenery": "track",
-    "accent": "#2b8ad8",
+    "accent": "#f2c200",
     "grip": 0.6,
-    "baseSpeed": 1.15,
-    "curve": 0.6,
-    "gears": 6
+    "baseSpeed": 1.1,
+    "curve": 0.5
   },
   "sources": [
-    "https://www.carexpert.com.au/car-news/2022-nissan-z-gt500-racer-to-replace-gt-r-in-super-gt-series",
-    "https://www.autosport.com/supergt/news/nissan-reveals-new-super-gt-car-as-replacement-for-gt-r/6852831/",
-    "https://www.autosport.com/supergt/news/motegi-super-gt-impul-ends-nissans-title-drought-in-dramatic-finale/10395741/",
-    "https://nissan.com.my/calsonic-impul-z-becomes-gt-series-champion-with-2nd-place-finish-at-motegi/"
+    "https://en.wikipedia.org/wiki/Gillet",
+    "https://en.wikipedia.org/wiki/Tony_Gillet",
+    "https://thetruthaboutcars.com/2019/10/rare-rides-a-2017-gillet-vertigo-best-a-man-can-get/"
   ]
 }

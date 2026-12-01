@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "name": "Vertigo",
+  "year": 1994,
+  "maker": "Gillet",
+  "country": "Belgium",
+  "class": "road",
+  "hook": "The quickest-accelerating road car in the 1994 Guinness book came not from Italy or Germany but from a tiny Belgian workshop.",
+  "story": "Think of the big names of the early 1990s. Ferrari. Porsche. Lamborghini. Factories, budgets, test tracks. Now think of one Belgian racing driver called Tony Gillet. He already knew this game. In January 1990 he took a specially modified Donkervoort, a light Dutch sports car, and set a record for a production car from standstill to 100 km/h. It took 3.85 seconds. Then he decided to build a car of his own. In January 1992 he wheeled the first Vertigo onto a stand at the Brussels Auto Show. It was small, low and light. Its chassis was carbon fibre and honeycomb, the kind of material Formula One teams used. In 1994 Gillet went back for the record. The Vertigo hit 100 km/h in 3.266 seconds, and the Guinness book wrote it down. Picture that. A small Belgian workshop had beaten every supercar maker at the one number everybody quotes. The giants have gone quicker since. But for a while, the fastest launch in the world came from Belgium.",
+  "description": "The Gillet Vertigo is a small, hand-built sports car from Gillet, the Belgian company that former racing driver Tony Gillet started in 1992. The first prototype was finished in 1991 and shown at the Brussels Auto Show in January 1992. Its chassis uses carbon fibre and honeycomb, a construction borrowed from Formula One, to stay stiff and light. In 1994 it set a Guinness record for road cars, 0–100 km/h in 3.266 seconds. Later versions raced in the Belgian GT championship and FIA GT.",
+  "stats": [
+    { "label": "0–100 km/h", "value": "3.266 s (Guinness record, 1994)" },
+    { "label": "Chassis", "value": "Carbon fibre and honeycomb" },
+    { "label": "Debut", "value": "Brussels Auto Show, January 1992" },
+    { "label": "Builder", "value": "Gillet, Belgium (founded 1992)" },
+    { "label": "Founder's first record", "value": "3.85 s to 100 km/h, modified Donkervoort (1990)" },
+    { "label": "Racing", "value": "Belcar and FIA GT, from 1998" }
+  ],
+  "photos": [],
+  "photoQuery": "Gillet Vertigo",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "k": "#0a0b0f",
+      "d": "#23262c",
+      "b": "#8fd3ff",
+      "y": "#fff6d0",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "................",
+      "....aaaaaaaa....",
+      "...yaaaaaaaay...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..abbbbbbbbbba..",
+      "..aakkkkkkkkaa..",
+      "..aallllllllaa..",
+      "..alkkkkkkkkla..",
+      "..alddddddddla..",
+      "..alkkkkkkkkla..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..rraaaaaaaarr..",
+      "...aaaaaaaaaa...",
+      "...kkkkkkkkkk...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "cone",
+    "scenery": "track",
+    "accent": "#f2c200",
+    "grip": 0.6,
+    "baseSpeed": 1.1,
+    "curve": 0.5
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gillet",
+    "https://en.wikipedia.org/wiki/Tony_Gillet",
+    "https://thetruthaboutcars.com/2019/10/rare-rides-a-2017-gillet-vertigo-best-a-man-can-get/"
+  ]
+}

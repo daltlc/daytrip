@@ -60,6 +60,19 @@ const ECHO_RUN = 8;
 // The name is the page heading; past this many characters it wraps on a phone.
 const NAME_AIM = 32;
 
+/** Newest and previous `accent` closer than this (straight-line RGB distance, 0–441) warns. */
+const ACCENT_NEAR = 48;
+
+/**
+ * Straight-line distance between two `#rrggbb` colours in RGB space.
+ * @param {string} a @param {string} b
+ */
+function rgbDistance(a, b) {
+  let sum = 0;
+  for (const i of [1, 3, 5]) sum += (parseInt(a.slice(i, i + 2), 16) - parseInt(b.slice(i, i + 2), 16)) ** 2;
+  return Math.sqrt(sum);
+}
+
 /**
  * The first run of `n` consecutive words (after `plain()`) that appears in both texts, or ''.
  * @param {string} a @param {string} b @param {number} n
@@ -230,6 +243,12 @@ if (index) {
       }
     });
     for (const n of dayFiles) if (!dates.includes(n.replace('.json', ''))) err('days/index.json', `missing entry for days/${n}`);
+    // Back-to-back days in similar colours look alike in the garage and the game; newest only.
+    const [cur, prev] = entries;
+    if (cur && prev && typeof cur.accent === 'string' && typeof prev.accent === 'string' && HEX_COLOR.test(cur.accent) && HEX_COLOR.test(prev.accent)) {
+      const gap = rgbDistance(cur.accent, prev.accent);
+      if (gap < ACCENT_NEAR) warn('days/index.json', `entry ${cur.date}: accent ${cur.accent} is close to the previous day's ${prev.accent} (distance ${Math.round(gap)}, aim for ${ACCENT_NEAR}+); pick a colour that sets the day apart`);
+    }
     const latest = readJson('days/latest.json');
     const newest = entries[0];
     if (latest && newest) {
