@@ -59,6 +59,8 @@ const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/
 const ECHO_RUN = 8;
 // The name is the page heading; past this many characters it wraps on a phone.
 const NAME_AIM = 32;
+// A stat label past this many characters (trimmed) squeezes the value column on a phone.
+const LABEL_AIM = 18;
 
 /** Newest and previous `accent` closer than this (straight-line RGB distance, 0–441) warns. */
 const ACCENT_NEAR = 48;
@@ -120,6 +122,7 @@ function checkDay(f, d, newest = false) {
     else if (newest && (d.stats.length < 5 || d.stats.length > 7)) warn(f, `${d.stats.length} stats; docs/SCHEMA.md asks for 5–7`);
     d.stats.forEach((s, i) => { if (!s || typeof s.label !== 'string' || typeof s.value !== 'string' || !s.label || !s.value) err(f, `stats[${i}] needs string label and value`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && /[()]/.test(s.label)) warn(f, `stats[${i}].label "${s.label}" has parentheses; move the qualifier into "tag"`); });
+    if (newest) d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && s.label.trim().length > LABEL_AIM) warn(f, `stats[${i}].label "${s.label.trim()}" is ${s.label.trim().length} characters; past about ${LABEL_AIM} it squeezes the value column on a phone, so shorten it and move the detail into the value`); });
     if (newest) {
       /** @type {Map<string, number>} */
       const pairs = new Map();

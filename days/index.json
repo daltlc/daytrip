@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-02", "name": "250F (chassis 2528)", "year": 1958, "class": "f1", "accent": "#b8202a" },
   { "date": "2026-12-01", "name": "Vertigo", "year": 1994, "class": "road", "accent": "#f2c200" },
   { "date": "2026-11-30", "name": "Z GT500", "year": 2022, "class": "jdm", "accent": "#2b8ad8" },
   { "date": "2026-11-29", "name": "Corolla H2 Concept", "year": 2021, "class": "touring", "accent": "#1f5fae" },
