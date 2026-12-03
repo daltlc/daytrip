@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "name": "Zagato Stelvio AZ1",
+  "year": 1989,
+  "maker": "Autech",
+  "country": "Japan",
+  "class": "exotic",
+  "hook": "Nissan's tuning arm planned two hundred of these Italian-bodied coupés at eighteen million yen each, and stopped near one hundred.",
+  "story": "Picture Japan in 1989. Money is everywhere. Autech, Nissan's special-projects arm, has a bold plan. Hire Zagato, the Milan coachbuilder. Give the project to Shinichiro Sakurai, the engineer who raised the Skyline. Build two hundred cars. Ask eighteen million yen for each one. That was roughly two Honda NSXs. Underneath sat a Nissan Leopard, with a turbocharged three-litre V6 and a four-speed automatic. On top sat a body made by hand in Italy. Look at the bonnet. The wing mirrors grow right out of it, in two little bulges. Then the costs kept climbing, and the buyers never really came. The line stopped somewhere between 88 and 104 cars, depending on who you ask. For years the Stelvio was a footnote, too strange and too dear. Today it has a small, devoted following. To them it is the whole bubble era in one car: lavish, hand-made, and wonderfully odd.",
+  "description": "The Autech Zagato Stelvio AZ1 was a joint project between Autech Japan, Nissan's special-vehicle subsidiary, and the Italian coachbuilder Zagato. It was shown in 1989 and built until about 1991 on a modified Nissan Leopard (F31) chassis. Power came from the turbocharged VG30DET V6, with a four-speed automatic. Zagato built the bodies in Italy, with the mirrors set into the bonnet. Two hundred were planned; between 88 and 104 were made.",
+  "stats": [
+    { "label": "Engine", "value": "3.0-litre turbo V6 (VG30DET)" },
+    { "label": "Power", "value": "280 PS (claimed)" },
+    { "label": "Gearbox", "value": "Four-speed automatic" },
+    { "label": "Base", "value": "Nissan Leopard (F31)" },
+    { "label": "Price new", "value": "¥18 million" },
+    { "label": "Built", "value": "88–104 of 200 planned (sources differ)" }
+  ],
+  "photos": [],
+  "photoQuery": "Autech Zagato Stelvio",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "k": "#0a0b0f",
+      "b": "#8fd3ff",
+      "w": "#f2f2f2",
+      "s": "#b9bec4",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "................",
+      ".....aaaaaa.....",
+      "...awaaaaaawa...",
+      "..aaaaaaaaaaaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkalaaaaaalakk.",
+      "..alblaaaalbla..",
+      "..aaaaaaaaaaaa..",
+      "..aaaaaaaaaaaa..",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..aakkkkkkkkaa..",
+      "..aakkkkkkkkaa..",
+      "..aakkkkkkkkaa..",
+      "..aabbbbbbbbaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..arrssssssrra..",
+      "...aaaaaaaaaa...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "rock",
+    "scenery": "mountain",
+    "accent": "#2f5d50",
+    "grip": 0.5,
+    "baseSpeed": 1.1,
+    "curve": 0.7,
+    "gears": 4
+  },
+  "sources": [
+    "https://silodrome.com/autech-zagato-stelvio-az1/",
+    "https://www.classicdriver.com/en/article/cars/how-could-we-possibly-forget-autech-zagato-stelvio",
+    "https://www.conceptcarz.com/view/z30260/autech-zagato-stelvio-az1.aspx",
+    "https://autocade.net/index.php/Autech_Zagato_Stelvio_AZ1"
+  ]
+}

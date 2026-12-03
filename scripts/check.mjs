@@ -252,6 +252,12 @@ if (index) {
       const gap = rgbDistance(cur.accent, prev.accent);
       if (gap < ACCENT_NEAR) warn('days/index.json', `entry ${cur.date}: accent ${cur.accent} is close to the previous day's ${prev.accent} (distance ${Math.round(gap)}, aim for ${ACCENT_NEAR}+); pick a colour that sets the day apart`);
     }
+    // Back-to-back days with the same obstacle and scenery play alike; newest only.
+    if (cur && prev && cur.date && prev.date && existsSync(path.join(daysDir, `${cur.date}.json`)) && existsSync(path.join(daysDir, `${prev.date}.json`))) {
+      const g = /** @type {DayFile | null} */ (readJson(`days/${cur.date}.json`))?.game;
+      const pg = /** @type {DayFile | null} */ (readJson(`days/${prev.date}.json`))?.game;
+      if (g && pg && g.obstacle && g.scenery && g.obstacle === pg.obstacle && g.scenery === pg.scenery) warn(`days/${cur.date}.json`, `game.obstacle "${g.obstacle}" and game.scenery "${g.scenery}" repeat the previous day's pair; change one so the game feels different from day to day`);
+    }
     const latest = readJson('days/latest.json');
     const newest = entries[0];
     if (latest && newest) {

@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-03", "name": "Zagato Stelvio AZ1", "year": 1989, "class": "exotic", "accent": "#2f5d50" },
   { "date": "2026-12-02", "name": "250F (chassis 2528)", "year": 1958, "class": "f1", "accent": "#b8202a" },
   { "date": "2026-12-01", "name": "Vertigo", "year": 1994, "class": "road", "accent": "#f2c200" },
   { "date": "2026-11-30", "name": "Z GT500", "year": 2022, "class": "jdm", "accent": "#2b8ad8" },
