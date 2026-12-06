@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-06", "name": "93 (Le Mans)", "year": 1959, "class": "vintage", "accent": "#b9bec4" },
   { "date": "2026-12-05", "name": "40/60 HP Aerodinamica", "year": 1914, "class": "concept", "accent": "#7d8a99" },
   { "date": "2026-12-04", "name": "Dakar Buggy \"The Beast\"", "year": 2018, "class": "offroad", "accent": "#e8641c" },
   { "date": "2026-12-03", "name": "Zagato Stelvio AZ1", "year": 1989, "class": "exotic", "accent": "#2f5d50" },

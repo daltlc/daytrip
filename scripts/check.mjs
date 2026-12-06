@@ -91,6 +91,8 @@ function sharedRun(a, b, n) {
   return '';
 }
 
+/** Mirrored pixel pairs a newest-day sprite may have differ before the symmetry warning. */
+const SYM_SLACK = 2;
 /** Words a newest-day hook should stay within; past 30 already warns on every day. */
 const HOOK_AIM = 25;
 
@@ -187,6 +189,12 @@ function checkDay(f, d, newest = false) {
       if (newest && sp.palette && typeof sp.palette === 'object') {
         const drawn = sp.rows.filter((r) => typeof r === 'string').join('');
         for (const k of Object.keys(sp.palette)) if (!drawn.includes(k)) warn(f, `sprite palette key "${k}" is never drawn; a stray colour is usually a typo in the rows, so use it or drop it`);
+      }
+      // docs/SPRITES.md asks for a symmetrical top-down car; a stray pixel or two is fine, more is usually a slip. Newest only.
+      if (newest) {
+        let off = 0;
+        for (const r of sp.rows) if (typeof r === 'string' && r.length === sp.w) for (let x = 0; x < sp.w / 2; x++) if (r[x] !== r[sp.w - 1 - x]) off++;
+        if (off > SYM_SLACK) warn(f, `sprite is not left–right symmetric (${off} mirrored pixel pairs differ, aim for ${SYM_SLACK} or fewer); docs/SPRITES.md asks for symmetry, so check the rows for a slip`);
       }
     }
     if (sp.palette) for (const [k, v] of Object.entries(sp.palette)) if (k.length !== 1 || !(v === 'ACCENT' || v === 'ACCENT_LIGHT' || HEX_COLOR.test(v))) err(f, `palette "${k}": "${v}" must be #rrggbb, ACCENT or ACCENT_LIGHT`);

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-06",
+  "name": "93 (Le Mans)",
+  "year": 1959,
+  "maker": "Saab",
+  "country": "Sweden",
+  "class": "vintage",
+  "hook": "At Le Mans in 1959, a Swedish family saloon with a 748 cc two-stroke ran the whole 24 hours and came home 12th overall.",
+  "story": "June 1959, Le Mans. The grid is full of Ferraris, Aston Martins and Porsches. And then there are two little Saab 93s. Round, humble family cars from Trollhättan. It is Saab's first time at the 24 Hours. Under each bonnet sits a three-cylinder two-stroke of just 748 cc. A two-stroke burns its oil with its fuel. So when you lift off on a long straight, the engine can go hungry. Saab's fix was a freewheel, letting the car coast while the engine idles. Now the race begins. One Saab, driven by Sid Hurrell and Roy North, breaks its engine and retires. The other is car 44, entered by Sture Nottorp, who shares it with Gunnar Bengtsson. Their task sounds simple. Keep a tiny engine screaming for a day and a night. Big, fast cars fall away around them. When the flag drops on Sunday afternoon, number 44 is still running. Twelfth overall. Not bad for a family car.",
+  "description": "The Saab 93 was Saab's small family saloon from 1955 to 1960, a front-wheel-drive teardrop that grew out of the company's first car, the 92. It used a 748 cc three-cylinder two-stroke engine mounted lengthways. In 1959 Saab sent two 93s to the 24 Hours of Le Mans for the first time. Car 44, driven by Sture Nottorp and Gunnar Bengtsson, lasted the full race and finished 12th overall, while its sister car retired with engine failure.",
+  "stats": [
+    { "label": "Engine", "value": "748 cc two-stroke three-cylinder" },
+    { "label": "Drivetrain", "value": "Front-wheel drive" },
+    { "label": "Weight", "value": "787 kg (road car)" },
+    { "label": "Le Mans 1959", "value": "12th overall" },
+    { "label": "Car number", "value": "44" },
+    { "label": "Drivers", "value": "Sture Nottorp, Gunnar Bengtsson" }
+  ],
+  "photos": [],
+  "photoQuery": "Saab 93",
+  "wikiTitle": "Saab 93",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b",
+      "s": "#e6e8ea"
+    },
+    "rows": [
+      "................",
+      "......ssss......",
+      ".....aaaaaa.....",
+      "....aaaaaaaa....",
+      "...kaaaaaaaak...",
+      "..kkaaaaaaaakk..",
+      "..kkaaaaaaaakk..",
+      "...kaaaaaaaak...",
+      "...abbbbbbbba...",
+      "...abbbbbbbba...",
+      "...aallllllaa...",
+      "...aallllllaa...",
+      "...aallllllaa...",
+      "...aabbbbbbaa...",
+      "...aaabbbbaaa...",
+      "...kaaaaaaaak...",
+      "..kkaaaaaaaakk..",
+      "..kkaaaaaaaakk..",
+      "...kaaaaaaaak...",
+      "....aaaaaaaa....",
+      "....raaaaaar....",
+      ".....aaaaaa.....",
+      "......ssss......",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#b9bec4",
+    "grip": 0.45,
+    "baseSpeed": 0.8,
+    "curve": 0.5,
+    "gears": 3,
+    "stars": [250, 650, 1200]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saab_93",
+    "https://www.racingsportscars.com/type/results/Saab/93.html",
+    "https://www.racingsportscars.com/driver/results/Sture-Nottorp-S.html"
+  ]
+}
