@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-07",
+  "name": "Impala SS",
+  "year": 1994,
+  "maker": "Chevrolet",
+  "country": "United States",
+  "class": "muscle",
+  "hook": "The Impala SS began as one designer's show car, and dealers ordered about 3,000 of them before Chevrolet had even agreed to build it.",
+  "story": "Picture Detroit in the early nineties. Chevy's big Caprice has just been reshaped, and buyers are not impressed. Sales are sliding. The division's boss turns to Jon Moss and asks for something exciting. Moss had joined General Motors in 1966, laying out drawings in Chevrolet engineering. Now he runs the special vehicles group. So he takes a Caprice and goes to work. He drops it lower. He paints the trim to match the body. He pulls off the hood ornament and gives it a single-bar grille. He adds a spoiler on the trunk. Underneath sits the tough police car hardware. Shown in 1992, the black sedan stops people cold. Dealers see it in 1993 and place around 3,000 orders on the spot. So Chevrolet builds it. Production starts in Arlington, Texas, on Valentine's Day 1994, and the car looks almost exactly like the show car. That is the trick. One person saw a muscle car hiding inside a family sedan, and simply took the disguise off.",
+  "description": "The 1994 to 1996 Chevrolet Impala SS is a full-size rear-drive sedan built on the Caprice B-body at GM's Arlington, Texas, plant. It grew from a 1992 concept by Jon Moss of Chevrolet Special Vehicles. Power comes from a 5.7-litre LT1 V8, a milder cast-iron-head version of the Corvette engine, through a four-speed automatic. Every 1994 car was black. Chevrolet built 69,768 in three years, and the car is now a collected modern classic.",
+  "stats": [
+    { "label": "Engine", "value": "5.7 L LT1 V8" },
+    { "label": "Power", "value": "260 hp @ 5,000 rpm" },
+    { "label": "Torque", "value": "330 lb-ft" },
+    { "label": "Gearbox", "value": "4-speed automatic (4L60-E)" },
+    { "label": "Drivetrain", "value": "Rear-wheel drive" },
+    { "label": "Built", "value": "6,303", "tag": "1994" },
+    { "label": "Built", "value": "69,768", "tag": "1994–96" }
+  ],
+  "photos": [],
+  "photoQuery": "Chevrolet Impala SS",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "l": "ACCENT_LIGHT", "k": "#0a0b0d", "w": "#f2f2f2", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      "................",
+      "....waaaaaaw....",
+      "....aaaaaaaa....",
+      "..kaaaaaaaaaak..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..kaaaaaaaaaak..",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..abbbbbbbbbba..",
+      "..aabbbbbbbbaa..",
+      "..kaaaaaaaaaak..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..kaaaaaaaaaak..",
+      "..aaaaaaaaaaaa..",
+      "..llllllllllll..",
+      "..raaaaaaaaaar..",
+      "....aaaaaaaa....",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "cone",
+    "scenery": "city",
+    "accent": "#3a3d44",
+    "grip": 0.45,
+    "baseSpeed": 1.0,
+    "curve": 0.4,
+    "gears": 4,
+    "stars": [300, 800, 1500]
+  },
+  "sources": [
+    "https://hagerty.com/media/?p=5154",
+    "https://m.roadkillcustoms.com/?p=59068",
+    "https://www.conceptcarz.com/vehicle/z189/info/contact.aspx",
+    "https://www.nookandtranny.com/ProNo_9496Impala.html"
+  ]
+}

@@ -93,6 +93,8 @@ function sharedRun(a, b, n) {
 
 /** Mirrored pixel pairs a newest-day sprite may have differ before the symmetry warning. */
 const SYM_SLACK = 2;
+/** Rows (inclusive) where docs/SPRITES.md places the front and rear wheels, checked on the newest sprite. */
+const WHEEL_BANDS = /** @type {const} */ ([[3, 6, "front"], [15, 18, "rear"]]);
 /** Words a newest-day hook should stay within; past 30 already warns on every day. */
 const HOOK_AIM = 25;
 
@@ -195,6 +197,11 @@ function checkDay(f, d, newest = false) {
         let off = 0;
         for (const r of sp.rows) if (typeof r === 'string' && r.length === sp.w) for (let x = 0; x < sp.w / 2; x++) if (r[x] !== r[sp.w - 1 - x]) off++;
         if (off > SYM_SLACK) warn(f, `sprite is not left–right symmetric (${off} mirrored pixel pairs differ, aim for ${SYM_SLACK} or fewer); docs/SPRITES.md asks for symmetry, so check the rows for a slip`);
+        // docs/SPRITES.md puts the wheels, drawn in `k`, in rows 3–6 and 15–18; a band with none usually means a shifted or recoloured wheel.
+        for (const [from, to, what] of WHEEL_BANDS) {
+          const band = sp.rows.slice(from, to + 1).filter((r) => typeof r === 'string').join('');
+          if (!band.includes('k')) warn(f, `sprite has no "k" wheel pixels in rows ${from}–${to}; docs/SPRITES.md puts the ${what} wheels there in near-black "k"`);
+        }
       }
     }
     if (sp.palette) for (const [k, v] of Object.entries(sp.palette)) if (k.length !== 1 || !(v === 'ACCENT' || v === 'ACCENT_LIGHT' || HEX_COLOR.test(v))) err(f, `palette "${k}": "${v}" must be #rrggbb, ACCENT or ACCENT_LIGHT`);
