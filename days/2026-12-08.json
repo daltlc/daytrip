@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "name": "Troll",
+  "year": 1956,
+  "maker": "Troll Plastik",
+  "country": "Norway",
+  "class": "road",
+  "hook": "Norway built its own fibreglass sports car in 1956, then was allowed to sell just fifteen of them at home.",
+  "story": "Think about Norway in the fifties. Fish, ships, timber. Not cars. Norway even had a deal to buy cars from the Soviet Union and Eastern Europe, while they bought Norwegian fish. Into that world walks Per Kohl-Larsen with a big idea. A Norwegian sports car, built in a small place called Lunde, in Telemark. He gets a German, Hanns Trippel, to shape a sleek little coupé. The body is fibreglass, still a new trick then. Underneath sits a stretched Gutbrod chassis with a tiny two-stroke twin. In October 1956 the press gets its first look. Early plans talk of two thousand cars a year. But the officials will only let him sell fifteen at home. They worry a local car could upset those trade deals. Investors read the signal and walk away. By early 1958 the company is bankrupt. Only about five Trolls were ever finished. You could say Norway built a car, and then talked itself out of it.",
+  "description": "The Troll is a small 2+2 coupé built by Troll Plastik & Bilindustri in Lunde, Telemark, between 1956 and 1958. Businessman Per Kohl-Larsen ran the project, and the German designer Hanns Trippel drew the fibreglass body. It sat on a Gutbrod Superior chassis lengthened by 15 cm, with a Gutbrod two-stroke twin driving the front wheels through a three-speed gearbox. Government limits on domestic sales scared off investors, and only about five were completed.",
+  "stats": [
+    { "label": "Engine", "value": "Gutbrod two-stroke twin" },
+    { "label": "Gearbox", "value": "3-speed Hurth manual" },
+    { "label": "Drivetrain", "value": "Front-wheel drive" },
+    { "label": "Body", "value": "Fibreglass 2+2 coupé" },
+    { "label": "Chassis", "value": "Gutbrod Superior, 15 cm longer" },
+    { "label": "Built", "value": "About 5 (1956–58)" },
+    { "label": "Home sales", "value": "15 permitted" }
+  ],
+  "photos": [],
+  "photoQuery": "Troll Plastik",
+  "wikiTitle": "Troll (automobile)",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "l": "ACCENT_LIGHT", "k": "#111318", "w": "#f2f2f2", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      "................",
+      ".....aaaaaa.....",
+      "....waaaaaaw....",
+      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaallllaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..aaabbbbbbaaa..",
+      "..aabbbbbbbbaa..",
+      "..aabbbbbbbbaa..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..aaabbbbbbaaa..",
+      "..aaaabbbbaaaa..",
+      "..aaaaaaaaaaaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..kaaaaaaaaaak..",
+      "..aaaaaaaaaaaa..",
+      "..raaaaaaaaaar..",
+      "...aaaaaaaaaa...",
+      ".....llllll.....",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "rock",
+    "scenery": "forest",
+    "accent": "#c8452f",
+    "grip": 0.45,
+    "baseSpeed": 0.8,
+    "curve": 0.6,
+    "gears": 3,
+    "stars": [250, 700, 1300]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Troll_(automobile)",
+    "https://www.tu.no/artikler/troll-bilen-ble-aldri-et-norsk-industrieventyr-na-har-ntnu-studenter-bygget-et-nytt-eksemplar/435265",
+    "https://lokalhistoriewiki.no/wiki/Troll_(bil)",
+    "https://sciencenorway.no/a/1712966"
+  ]
+}
