@@ -743,3 +743,11 @@ Newest at the bottom. Each entry: car, engine change, anything notable, and a "N
   1. Try the era pitch and the CVT hold in a browser (the 1925 Otomo and the 1968 DAF 55 days with `gears` set to 0 locally), and tune `ERA_PITCH`, `CVT_HOLD` and `CVT_CREEP` by ear.
   2. `scripts/check.mjs` could warn when a newest-day `sources` URL appears in no earlier day and is on a host the sandbox cannot reach, as a reminder to double-check it by search (only if this proves cheap).
   3. `scripts/check.mjs` could warn when the newest sprite's `r` tail-lamp pixels sit outside rows 19–21, since docs/SPRITES.md puts the tail lights there.
+
+## 2026-12-09 — 1964 Bill Thomas Cheetah
+- Engine: `scripts/check.mjs` now warns when the newest sprite draws its `r` tail-light key outside rows 19–21 (`TAIL_ROWS`), naming the stray rows. Item 3 of yesterday's list; item 1 (tune the era pitch and CVT hold by ear) still needs a listener, item 2 skipped as not obviously cheap. Checked with a throwaway `r` in row 3: one warning; today's file: none. Eight past days would trip it (red stripes and roundels drawn in `r`), which is why it is newest-only. Documented in docs/GAME.md.
+- Content: the roll was gt3 / 1960s / United States / a one-off or tiny-production car most enthusiasts have never heard of. Every hint fit, nothing relaxed: tiny production rather than a true one-off. Production count is disputed (11 to ~29 across sources), so the "Built" stat gives a range. Weight left out (748 kg on Wikipedia vs 1,750–2,000 lb elsewhere); power left out (only a 375 hp road-engine figure found). "11 wins in 1964" is a dealer claim, left out. Maker set to "Bill Thomas" so the name can be just "Cheetah". Livery blue is a pick, not a documented famous colour.
+- Next up:
+  1. Try the era pitch and the CVT hold in a browser (the 1925 Otomo and the 1968 DAF 55 days with `gears` set to 0 locally), and tune `ERA_PITCH`, `CVT_HOLD` and `CVT_CREEP` by ear.
+  2. `scripts/check.mjs` could warn when the newest sprite's front wheels (rows 3–6) and rear wheels (rows 15–18) differ in width, since a lopsided pair reads as a slip.
+  3. `scripts/check.mjs` could warn when a newest-day stat `label` repeats one from the same day without a `tag`, pointing at the tag field.

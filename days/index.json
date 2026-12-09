@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-09", "name": "Cheetah", "year": 1964, "class": "gt3", "accent": "#2a62b8" },
   { "date": "2026-12-08", "name": "Troll", "year": 1956, "class": "road", "accent": "#c8452f" },
   { "date": "2026-12-07", "name": "Impala SS", "year": 1994, "class": "muscle", "accent": "#3a3d44" },
   { "date": "2026-12-06", "name": "93 (Le Mans)", "year": 1959, "class": "vintage", "accent": "#b9bec4" },

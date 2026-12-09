@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-09",
+  "name": "Cheetah",
+  "year": 1964,
+  "maker": "Bill Thomas",
+  "country": "United States",
+  "class": "gt3",
+  "hook": "The Cheetah had no driveshaft: its Chevy V8 sat so far back that the gearbox met the rear axle through a single U-joint.",
+  "story": "Most front-engined cars spin a long shaft under your seat to reach the rear wheels. The Cheetah threw it away. In 1963, Chevrolet tuner Bill Thomas and his fabricator Don Edmunds set out to beat Carroll Shelby's Cobra. They took a Corvette 327 V8 and pushed it back until it sat behind the front axle. The gearbox ended up nearly touching the rear differential, linked by one U-joint. The wheelbase was just 90 inches. The balance was superb. The cockpit was not. Your legs sat right beside the engine and its exhaust headers, and drivers baked. Some cut cooling ducts into the roof. One team simply sawed the roof off and raced it open. The real trouble came from the rulebook. To race as a GT, Thomas needed 100 cars. Then the bar rose to 1,000. Chevrolet quietly backed away, and only a handful were finished. So the Cheetah raced among the specials instead, a cat that rarely got to meet the snake it was born to hunt.",
+  "description": "The Cheetah was a small front-engined coupe built in Anaheim, California, by Bill Thomas Race Cars between 1963 and 1966. Don Edmunds laid out the tube chassis and sketched the body. Chevrolet supplied the major parts behind the scenes: the 327 cubic-inch small-block V8, a Muncie gearbox and an independent rear end. The first bodies were aluminum; later ones were fiberglass. Nobody agrees on how many were built. Estimates run from about eleven to more than twenty.",
+  "stats": [
+    { "label": "Engine", "value": "327 cu in Chevrolet small-block V8" },
+    { "label": "Wheelbase", "value": "90 in (2,286 mm)" },
+    { "label": "Driveshaft", "value": "None, one U-joint to the differential" },
+    { "label": "Body", "value": "Aluminum, then fiberglass" },
+    { "label": "Built", "value": "1963–1966, roughly 11 to 20-odd" },
+    { "label": "GT homologation", "value": "100 cars, then 1,000" }
+  ],
+  "photos": [],
+  "photoQuery": "Bill Thomas Cheetah",
+  "wikiTitle": "Bill Thomas Cheetah",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "k": "#111318", "w": "#f2f2f2", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      "......aaaa......",
+      "....aaaaaaaa....",
+      "...aaaaaaaaaa...",
+      ".kkaaaawwaaaakk.",
+      ".kkaaaawwaaaakk.",
+      ".kkaaaawwaaaakk.",
+      "..aaaaawwaaaaa..",
+      "..aaaaawwaaaaa..",
+      "..aaaaawwaaaaa..",
+      "..aaaaawwaaaaa..",
+      "..aaabbbbbbaaa..",
+      "..aabbbbbbbbaa..",
+      "..aaaaawwaaaaa..",
+      "..aaaaawwaaaaa..",
+      "..aabbbbbbbbaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..raaaaaaaaaar..",
+      "...aaaaaaaaaa...",
+      "................",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#2a62b8",
+    "grip": 0.55,
+    "baseSpeed": 1.1,
+    "curve": 0.6,
+    "gears": 4,
+    "stars": [300, 800, 1500]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bill_Thomas_Cheetah",
+    "https://www.thetruthaboutcars.com/2010/09/the-cobra-and-the-cheetah-a-muscle-car-tale-part-two/",
+    "https://www.lsxmag.com/?p=4479",
+    "https://pedalcommander.com/blogs/driveway/the-untold-saga-of-bill-thomas-cheetah"
+  ]
+}

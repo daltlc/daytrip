@@ -95,6 +95,8 @@ function sharedRun(a, b, n) {
 const SYM_SLACK = 2;
 /** Rows (inclusive) where docs/SPRITES.md places the front and rear wheels, checked on the newest sprite. */
 const WHEEL_BANDS = /** @type {const} */ ([[3, 6, "front"], [15, 18, "rear"]]);
+/** Rows (inclusive) where docs/SPRITES.md places the tail lights; newest-day `r` pixels outside them warn. */
+const TAIL_ROWS = /** @type {const} */ ([19, 21]);
 /** RGB distance a newest-day ACCENT body colour should keep from the sprite's `k` wheel colour, so the wheels still read. */
 const WHEEL_NEAR = 90;
 /** Words a newest-day hook should stay within; past 30 already warns on every day. */
@@ -203,6 +205,11 @@ function checkDay(f, d, newest = false) {
         for (const [from, to, what] of WHEEL_BANDS) {
           const band = sp.rows.slice(from, to + 1).filter((r) => typeof r === 'string').join('');
           if (!band.includes('k')) warn(f, `sprite has no "k" wheel pixels in rows ${from}–${to}; docs/SPRITES.md puts the ${what} wheels there in near-black "k"`);
+        }
+        // docs/SPRITES.md puts the red `r` tail lights in rows 19–21; an `r` elsewhere is usually a shifted tail or a mislabelled colour.
+        if (sp.palette && 'r' in sp.palette) {
+          const stray = sp.rows.flatMap((r, i) => (typeof r === 'string' && r.includes('r') && (i < TAIL_ROWS[0] || i > TAIL_ROWS[1]) ? [i] : []));
+          if (stray.length) warn(f, `sprite draws "r" tail-light pixels in row${stray.length > 1 ? 's' : ''} ${stray.join(', ')}; docs/SPRITES.md puts the tail lights in rows ${TAIL_ROWS[0]}–${TAIL_ROWS[1]}, so move them or give other red details their own key`);
         }
         // A dark ACCENT body next to near-black `k` wheels hides them on the road; ACCENT_LIGHT is lighter, so only ACCENT is checked.
         const wheel = sp.palette?.k, accent = d.game?.accent;
