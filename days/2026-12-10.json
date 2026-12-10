@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "name": "Model A",
+  "year": 1917,
+  "maker": "Mitsubishi",
+  "country": "Japan",
+  "class": "jdm",
+  "hook": "Japan's first series-production car came out of a shipyard, shaped by hand with hammers and chisels because the country had almost no car-making tools.",
+  "story": "In 1917, the people asked to build a Mitsubishi car had never built one. They built ships. At the company's Kobe yard, a small team was told to make a passenger car fit for government officials and top executives. There were no design drawings to start from. Hardly anyone in Japan understood petrol engines. Specialist machine tools were scarce. So the team used what a shipyard has plenty of: hammers, chisels and skilled hands. Their guide was an Italian car, the Fiat Tipo 3. The first finished Model A rolled out in November 1918. The rear compartment was lined with lacquered white cypress, and the seats wore cloth from England. It looked every bit the official's car. But a car made by hand is a costly car. Cheaper imports from America and Europe kept arriving, and buyers chose them. By 1921, twenty-two had been built, prototypes included, and the shipyard went back to ships. The Model A you can see today in Okazaki is a replica, rebuilt from documents of the time.",
+  "description": "The Mitsubishi Model A was a four-door, seven-seat sedan built by Mitsubishi Shipbuilding at its Kobe yard between 1917 and 1921. It was the only car the shipbuilder ever made, and it is credited as Japan's first series-production car. A front-mounted 2.8-litre four-cylinder engine drove the rear wheels. It was meant as a luxury car for officials and executives, but it cost too much to build. In 2019 the Japan Automotive Hall of Fame named it a Historic Car.",
+  "stats": [
+    { "label": "Engine", "value": "2,765 cc inline-four" },
+    { "label": "Power", "value": "35 hp (26 kW)" },
+    { "label": "Layout", "value": "Front engine, rear-wheel drive" },
+    { "label": "Body", "value": "Four doors, seven seats" },
+    { "label": "Built", "value": "22, prototypes included, 1917–1921" },
+    { "label": "Based on", "value": "Fiat Tipo 3" }
+  ],
+  "photos": [],
+  "photoQuery": "Mitsubishi Model A",
+  "wikiTitle": "Mitsubishi Model A",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "l": "ACCENT_LIGHT", "n": "#c8ccd0", "k": "#111318", "w": "#f2f2f2", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      ".....nnnnnn.....",
+      "...w.nnnnnn.w...",
+      "....aaaaaaaa....",
+      ".kk.aaaaaaaa.kk.",
+      ".kkaaaaaaaaaakk.",
+      ".kk.aaaaaaaa.kk.",
+      "....aaaaaaaa....",
+      "...aaaaaaaaaa...",
+      "...abbbbbbbba...",
+      "...aaaaaaaaaa...",
+      "...llllllllll...",
+      "...llllllllll...",
+      "...lbllllllbl...",
+      "...llllllllll...",
+      "...llllllllll...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaaaaaaaa...",
+      "...raaaaaaaar...",
+      "....aaaaaaaa....",
+      "................",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "crate",
+    "scenery": "coast",
+    "accent": "#6b5844",
+    "grip": 0.4,
+    "baseSpeed": 0.8,
+    "curve": 0.4,
+    "stars": [300, 800, 1500]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mitsubishi_Model_A",
+    "https://media.mitsubishicars.com/en-US/releases/mitsubishi-model-a-selected-as-historic-car-by-jahfa",
+    "https://www.justcars.com.au/news-and-reviews/mitsubishi-model-a-recognised-by-jahfa/792899",
+    "https://www.motorious.com/articles/highlights/mitsubishi-model-a-jahfa/"
+  ]
+}

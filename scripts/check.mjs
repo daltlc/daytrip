@@ -95,6 +95,8 @@ function sharedRun(a, b, n) {
 const SYM_SLACK = 2;
 /** Rows (inclusive) where docs/SPRITES.md places the front and rear wheels, checked on the newest sprite. */
 const WHEEL_BANDS = /** @type {const} */ ([[3, 6, "front"], [15, 18, "rear"]]);
+/** Outer columns per side searched for `k` wheel pixels when comparing front and rear wheel width on the newest sprite. */
+const WHEEL_COLS = 4;
 /** Rows (inclusive) where docs/SPRITES.md places the tail lights; newest-day `r` pixels outside them warn. */
 const TAIL_ROWS = /** @type {const} */ ([19, 21]);
 /** RGB distance a newest-day ACCENT body colour should keep from the sprite's `k` wheel colour, so the wheels still read. */
@@ -206,6 +208,11 @@ function checkDay(f, d, newest = false) {
           const band = sp.rows.slice(from, to + 1).filter((r) => typeof r === 'string').join('');
           if (!band.includes('k')) warn(f, `sprite has no "k" wheel pixels in rows ${from}–${to}; docs/SPRITES.md puts the ${what} wheels there in near-black "k"`);
         }
+        // Front and rear wheels drawn at different widths usually mean a slip in one row; deliberately wider rear tyres can ignore it.
+        const wheelWidth = (/** @type {number} */ from, /** @type {number} */ to) => Math.max(0, ...sp.rows.slice(from, to + 1).filter((r) => typeof r === 'string').map((r) => [...r.slice(0, WHEEL_COLS)].filter((c) => c === 'k').length));
+        const [[ff, ft], [rf, rt]] = WHEEL_BANDS;
+        const front = wheelWidth(ff, ft), rear = wheelWidth(rf, rt);
+        if (front && rear && front !== rear) warn(f, `sprite front wheels are ${front} px wide and rear wheels ${rear} px (the "k" pixels in the outer ${WHEEL_COLS} columns of rows ${ff}–${ft} and ${rf}–${rt}); a lopsided pair usually means a slip in one row, so match them unless the rear tyres really are wider`);
         // docs/SPRITES.md puts the red `r` tail lights in rows 19–21; an `r` elsewhere is usually a shifted tail or a mislabelled colour.
         if (sp.palette && 'r' in sp.palette) {
           const stray = sp.rows.flatMap((r, i) => (typeof r === 'string' && r.includes('r') && (i < TAIL_ROWS[0] || i > TAIL_ROWS[1]) ? [i] : []));
