@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "name": "Tipo 8A",
+  "year": 1929,
+  "maker": "Isotta Fraschini",
+  "country": "Italy",
+  "class": "exotic",
+  "hook": "The grand car that carries a forgotten silent-film star through Sunset Boulevard is a 1929 Isotta Fraschini Tipo 8A, already twenty years out of date.",
+  "story": "Picture a film about a woman stuck in the past. Norma Desmond was a silent-film star, and nobody calls her anymore. She lives in a fading mansion on Sunset Boulevard. Her car had to say all of that without a word. So the 1950 film gave her an Isotta Fraschini Tipo 8A, built in Milan in 1929. In the twenties, this was a star's car. Rudolph Valentino ordered one. In America, the bare chassis alone cost $9,750, before anyone built a body on it. The factory promised every car could reach 150 km/h. The film car wore a coupé de ville body by Castagna. The chauffeur sat up front in the open air. The passenger rode behind glass, in a private room on wheels. Gloria Swanson played Norma, and the car became part of her. Her initials are still on the rear doors. A car shown as that very one sits in the national automobile museum in Turin. It has been back in Italy since 1972.",
+  "description": "The Tipo 8A was Isotta Fraschini's flagship from 1924 to 1931, replacing the Tipo 8. The Milan firm, which also built aircraft and marine engines, sold it as a rolling chassis with a 7.4-litre straight-eight. Coachbuilders such as Castagna in Italy and Fleetwood in America then built bodies to order. About 950 were made. In the United States it cost more than almost any other car, and wealthy buyers weighed it against the Duesenberg.",
+  "stats": [
+    { "label": "Engine", "value": "7,370 cc straight-eight" },
+    { "label": "Top speed", "value": "150 km/h (93 mph), promised" },
+    { "label": "Built", "value": "About 950, 1924–1931" },
+    { "label": "Chassis price", "value": "$9,750 in the US" },
+    { "label": "Film car body", "value": "Castagna coupé de ville" },
+    { "label": "On screen", "value": "Sunset Boulevard (1950)" }
+  ],
+  "photos": [],
+  "photoQuery": "Isotta Fraschini Tipo 8A",
+  "wikiTitle": "Isotta Fraschini Tipo 8A",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "l": "ACCENT_LIGHT", "n": "#c8ccd0", "k": "#111318", "w": "#f2f2f2", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      "......nnnn......",
+      "...w..nnnn..w...",
+      "...l..aaaa..l...",
+      ".kkll.aaaa.llkk.",
+      ".kkll.aaaa.llkk.",
+      ".kkll.aaaa.llkk.",
+      "....l.aaaa.l....",
+      "....aaaaaaaa....",
+      "...abbbbbbbba...",
+      "...aaaaaaaaaa...",
+      "...llllllllll...",
+      "...llllllllll...",
+      "...lbllllllbl...",
+      "...llllllllll...",
+      "...llllllllll...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaaaaaaaa...",
+      "...raaaaaaaar...",
+      "....aaaaaaaa....",
+      ".....nnnnnn.....",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "cone",
+    "scenery": "city",
+    "accent": "#8a2338",
+    "grip": 0.4,
+    "baseSpeed": 0.9,
+    "curve": 0.4,
+    "stars": [300, 800, 1500]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Isotta_Fraschini_Tipo_8A",
+    "https://artsandculture.google.com/asset/isotta-fraschini-mod-8-a/5QF2ZC_F2iHROQ",
+    "https://audrainautomuseum.org/history-luxury-sport-automobiles-in-newport/1927-isotta-fraschini-tipo-8a-s-fleetwood-roadster",
+    "https://www.supercars.net/blog/?p=17489"
+  ]
+}

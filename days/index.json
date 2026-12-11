@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-11", "name": "Tipo 8A", "year": 1929, "class": "exotic", "accent": "#8a2338" },
   { "date": "2026-12-10", "name": "Model A", "year": 1917, "class": "jdm", "accent": "#6b5844" },
   { "date": "2026-12-09", "name": "Cheetah", "year": 1964, "class": "gt3", "accent": "#2a62b8" },
   { "date": "2026-12-08", "name": "Troll", "year": 1956, "class": "road", "accent": "#c8452f" },

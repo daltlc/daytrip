@@ -351,7 +351,8 @@ class Speaker {
     if (this.#index >= this.#spans.length) { this.#index = 0; this.stop(); return; }
     const span = this.#spans[this.#index];
     this.#highlight(span);
-    if (this.#index > 0) span.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    // Follow the reader down the page; a jump rather than a glide under prefers-reduced-motion.
+    if (this.#index > 0) span.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     const utterance = new SpeechSynthesisUtterance((span.textContent ?? '').trim());
     if (this.#voice) utterance.voice = this.#voice;
     utterance.onend = () => { if (this.#playing) { this.#index++; this.#next(); } };
