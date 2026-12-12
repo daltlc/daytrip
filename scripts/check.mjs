@@ -101,6 +101,15 @@ const WHEEL_COLS = 4;
 const TAIL_ROWS = /** @type {const} */ ([19, 21]);
 /** RGB distance a newest-day ACCENT body colour should keep from the sprite's `k` wheel colour, so the wheels still read. */
 const WHEEL_NEAR = 90;
+/**
+ * The lower-cased article title an English Wikipedia URL points at, or '' for any other URL.
+ * @param {unknown} u
+ */
+function wikiArticle(u) {
+  const m = /^https?:\/\/en\.(?:m\.)?wikipedia\.org\/wiki\/([^?#]+)/.exec(String(u ?? ''));
+  if (!m) return '';
+  try { return decodeURIComponent(m[1]).replace(/_/g, ' ').trim().toLowerCase(); } catch { return ''; }
+}
 /** Words a newest-day hook should stay within; past 30 already warns on every day. */
 const HOOK_AIM = 25;
 
@@ -173,6 +182,11 @@ function checkDay(f, d, newest = false) {
   if (d.wikiTitle !== undefined && (typeof d.wikiTitle !== 'string' || !d.wikiTitle.trim() || /^https?:|_/.test(d.wikiTitle))) err(f, 'wikiTitle must be the article title as written, like "Lancia Stratos" (not a URL, spaces not underscores)');
   if (!(Array.isArray(d.photos) && d.photos.length) && !d.photoQuery && !d.wikiTitle) warn(f, 'no photos, photoQuery or wikiTitle; the page will have no pictures');
   if (newest && d.wikiTitle === undefined) warn(f, 'no wikiTitle; set it to the English Wikipedia article about this exact car (from a search result URL) if one exists, since its lead image is the most reliable photo');
+  if (newest && typeof d.wikiTitle === 'string' && d.wikiTitle.trim() && Array.isArray(d.sources)) {
+    const want = d.wikiTitle.trim().toLowerCase();
+    const titles = d.sources.map(wikiArticle).filter(Boolean);
+    if (!titles.includes(want)) warn(f, `wikiTitle "${d.wikiTitle.trim()}" matches no en.wikipedia.org/wiki/... URL in sources${titles.length ? ` (found ${titles.map(t => `"${t}"`).join(', ')})` : ''}; take the title from the article's URL and list that article in sources so it is credited`);
+  }
   if (newest && typeof d.photoQuery === 'string' && typeof d.maker === 'string' && plain(d.maker) && !` ${plain(d.photoQuery)} `.includes(` ${plain(d.maker)} `)) warn(f, `photoQuery "${d.photoQuery}" does not mention the maker (${d.maker}); Commons titles name it, so the page search needs it`);
   if (newest && typeof d.name === 'string' && typeof d.maker === 'string' && d.maker.trim() && d.name.trim().toLowerCase().startsWith(`${d.maker.trim().toLowerCase()} `)) warn(f, `name "${d.name}" starts with the maker (${d.maker}); the page shows the maker under the name, so drop it (a hyphenated designation like "GAZ-64" is fine)`);
   if (newest && typeof d.name === 'string' && d.name.trim().length > NAME_AIM) warn(f, `name "${d.name}" is ${d.name.trim().length} characters; the heading wraps on a phone past about ${NAME_AIM}, so move the detail into the story or a stat`);

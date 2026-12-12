@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "name": "Peralta S",
+  "year": 2025,
+  "maker": "GFG Style",
+  "country": "Italy",
+  "class": "concept",
+  "hook": "Fabrizio Giugiaro's first one-off has no paint at all, just polished aluminium, and its wedge answers a Maserati his father drew half a century ago.",
+  "story": "In the early 1970s, Giorgetto Giugiaro drew a Maserati like a blade. It was called the Boomerang. It was flat, low and sharp, and it was a show car, built to stop people in their tracks. Half a century later, his son picked up the thread. Fabrizio Giugiaro runs GFG Style, the Turin studio the two of them founded in 2015. A Mexican collector, Carlos Peralta, came to him with his sons. They wanted a car nobody else could own. Fabrizio's answer was a wedge. He took a Maserati MC20 and kept its chassis and its twin-turbo V6. Then he gave it a whole new skin. That skin is aluminium, shaped by hand and polished until it works like a mirror. Only the splitter, the sills and the diffuser break the metal, in bare carbon fibre. To climb in, you tilt the canopy forward. It was the studio's very first one-off. It rolled out in Mexico in March 2025, a son's reply to his father's famous dream.",
+  "description": "The Peralta S is a one-off coachbuilt car from GFG Style, the Turin design studio Giorgetto and Fabrizio Giugiaro founded in 2015. Fabrizio designed it for Mexican collector Carlos Peralta and his sons Juan Carlos and Nicolas. Underneath is a Maserati MC20: mid-engined and rear-wheel drive, with a 3.0-litre twin-turbo V6. The body is hand-formed, mirror-polished aluminium, and its wedge shape pays tribute to the Maserati Boomerang. It was first shown at the Pastejé Automotive Invitational in Mexico on 22 March 2025.",
+  "stats": [
+    { "label": "Base", "value": "Maserati MC20" },
+    { "label": "Engine", "value": "3.0-litre twin-turbo V6, mid-mounted" },
+    { "label": "Power", "value": "621 hp" },
+    { "label": "Drivetrain", "value": "Rear-wheel drive" },
+    { "label": "Body", "value": "Hand-formed polished aluminium" },
+    { "label": "Built", "value": "1 (one-off)" },
+    { "label": "Debut", "value": "22 March 2025, Pastejé, Mexico" }
+  ],
+  "photos": [],
+  "photoQuery": "GFG Style Peralta S",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "l": "ACCENT_LIGHT", "c": "#3a3f45", "k": "#111318", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      ".......ll.......",
+      "....llllllll....",
+      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..abbbbbbbbbba..",
+      "..aabbbbbbbbaa..",
+      "..aaaaaaaaaaaa..",
+      "..alllllllllla..",
+      "..allcccccclla..",
+      "..aaaaaaaaaaaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..caaaaaaaaaac..",
+      "..arraaaaaarra..",
+      "..aaaaaaaaaaaa..",
+      "...cccccccccc...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "cone",
+    "scenery": "mountain",
+    "accent": "#c3cad2",
+    "grip": 0.6,
+    "baseSpeed": 1.15,
+    "curve": 0.6,
+    "stars": [300, 800, 1500]
+  },
+  "sources": [
+    "https://www.carscoops.com/?p=3179398",
+    "https://autodesignmagazine.com/en/2025/03/gfg-style-unveils-its-first-one-off-it-is-called-peralta-s/",
+    "https://www.ultimatecarpage.com/car/8814/Peralta-S.html",
+    "https://en.wikipedia.org/wiki/Giorgetto_Giugiaro"
+  ]
+}
