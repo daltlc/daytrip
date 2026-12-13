@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-13", "name": "4CV", "year": 1947, "class": "vintage", "accent": "#d9b85c" },
   { "date": "2026-12-12", "name": "Peralta S", "year": 2025, "class": "concept", "accent": "#c3cad2" },
   { "date": "2026-12-11", "name": "Tipo 8A", "year": 1929, "class": "exotic", "accent": "#8a2338" },
   { "date": "2026-12-10", "name": "Model A", "year": 1917, "class": "jdm", "accent": "#6b5844" },

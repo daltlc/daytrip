@@ -110,6 +110,18 @@ function wikiArticle(u) {
   if (!m) return '';
   try { return decodeURIComponent(m[1]).replace(/_/g, ' ').trim().toLowerCase(); } catch { return ''; }
 }
+/**
+ * The canonical `https://en.wikipedia.org/wiki/<Title>` form of an English Wikipedia link written with another host
+ * (mobile `en.m.`, `wikipedia.com`, `www.`, capitals) or `http:`, or '' when the URL is already canonical or not English Wikipedia.
+ * @param {unknown} u
+ */
+function wikiCanonical(u) {
+  const s = String(u ?? '');
+  const m = /^https?:\/\/((?:en\.)?(?:m\.)?(?:www\.)?wikipedia\.(?:org|com))\/wiki\/(.+)$/i.exec(s);
+  if (!m) return '';
+  const fixed = `https://en.wikipedia.org/wiki/${m[2]}`;
+  return fixed === s ? '' : fixed;
+}
 /** Words a newest-day hook should stay within; past 30 already warns on every day. */
 const HOOK_AIM = 25;
 
@@ -186,6 +198,10 @@ function checkDay(f, d, newest = false) {
     const want = d.wikiTitle.trim().toLowerCase();
     const titles = d.sources.map(wikiArticle).filter(Boolean);
     if (!titles.includes(want)) warn(f, `wikiTitle "${d.wikiTitle.trim()}" matches no en.wikipedia.org/wiki/... URL in sources${titles.length ? ` (found ${titles.map(t => `"${t}"`).join(', ')})` : ''}; take the title from the article's URL and list that article in sources so it is credited`);
+  }
+  if (newest && Array.isArray(d.sources)) for (const u of d.sources) {
+    const fixed = wikiCanonical(u);
+    if (fixed) warn(f, `source "${u}" is a non-canonical Wikipedia link; use "${fixed}" so the footer credits the real article and the wikiTitle check can see it`);
   }
   if (newest && typeof d.photoQuery === 'string' && typeof d.maker === 'string' && plain(d.maker) && !` ${plain(d.photoQuery)} `.includes(` ${plain(d.maker)} `)) warn(f, `photoQuery "${d.photoQuery}" does not mention the maker (${d.maker}); Commons titles name it, so the page search needs it`);
   if (newest && typeof d.name === 'string' && typeof d.maker === 'string' && d.maker.trim() && d.name.trim().toLowerCase().startsWith(`${d.maker.trim().toLowerCase()} `)) warn(f, `name "${d.name}" starts with the maker (${d.maker}); the page shows the maker under the name, so drop it (a hyphenated designation like "GAZ-64" is fine)`);
