@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-14",
+  "name": "Rexton DKR",
+  "year": 2019,
+  "maker": "SsangYong",
+  "country": "South Korea",
+  "class": "offroad",
+  "hook": "SsangYong's Dakar Rexton kept the family SUV's name and headlights, and almost nothing else: underneath sat a mid-engined, rear-drive V8 buggy.",
+  "story": "Picture the road-going Rexton. A big, sensible seven-seater from South Korea. Now forget nearly all of it. For the 2019 Dakar, SsangYong rolled out a Rexton that kept the badge and the headlights. Everything under the skin was new. A frame of welded chrome-moly steel tubes. A V8 race engine in the middle, right behind the crew. Power went only to the rear wheels, through a six-speed sequential box. That is a desert buggy wearing an SUV's face. The car was built in Spain, by SsangYong's Spanish arm, and the crew was Spanish too. Óscar Fuertes drove. Diego Vallejo read the notes. A year before, the pair had raced a buggy badged as a Tivoli. This time the whole rally stayed in Peru. Ten stages, out of Lima and back again, with dunes almost every day. They kept the Rexton alive for about 3,000 timed kilometres. After more than 63 hours of racing, they came home 33rd overall.",
+  "description": "The SsangYong Rexton DKR was a cross-country rally car built for the 2019 Dakar Rally, which ran entirely in Peru. Apart from its name and headlights, it shared nothing with the Rexton SUV. It used a tubular chrome-molybdenum steel chassis, a mid-mounted V8 race engine of about 450 hp and rear-wheel drive through a Sadev six-speed sequential gearbox. SsangYong's Spanish operation ran it, with Óscar Fuertes driving and Diego Vallejo navigating. They finished the event 33rd overall.",
+  "stats": [
+    { "label": "Engine", "value": "V8 race engine, mid-mounted" },
+    { "label": "Power", "value": "About 450 hp" },
+    { "label": "Gearbox", "value": "Sadev 6-speed sequential" },
+    { "label": "Drivetrain", "value": "Rear-wheel drive" },
+    { "label": "0–100 km/h", "value": "4.4 s" },
+    { "label": "Top speed", "value": "195 km/h" },
+    { "label": "Result", "value": "33rd overall, 2019 Dakar" }
+  ],
+  "photos": [],
+  "photoQuery": "SsangYong Rexton DKR",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "w": "#f2f2f2",
+      "g": "#2b2d31",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "................",
+      "....wwaaaaww....",
+      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..aaggggggggaa..",
+      "..aawwwwwwwwaa..",
+      "..aaaaaaaaaaaa..",
+      "..aaggaggaggaa..",
+      "..aaggaggaggaa..",
+      "..aaaaaaaaaaaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..rgaaaaaaaagr..",
+      "...gggggggggg...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "rock",
+    "scenery": "desert",
+    "accent": "#b8202f",
+    "grip": 0.3,
+    "baseSpeed": 1.05,
+    "curve": 0.7,
+    "gears": 6
+  },
+  "sources": [
+    "https://www.autocar.co.uk/node/88514",
+    "https://www.carscoops.com/2018/12/coolest-ssangyong-right-now-450-hp-rexton-cant-buy/",
+    "https://www.diariomotor.com/competicion/noticia/ssangyong-espana-desvela-su-nuevo-rexton-dkr-para-afrontar-el-dakar-2019",
+    "https://www.peruinforma.com/?p=150674"
+  ]
+}

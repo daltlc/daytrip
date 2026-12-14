@@ -203,6 +203,9 @@ function checkDay(f, d, newest = false) {
     const fixed = wikiCanonical(u);
     if (fixed) warn(f, `source "${u}" is a non-canonical Wikipedia link; use "${fixed}" so the footer credits the real article and the wikiTitle check can see it`);
   }
+  // `country` is optional and printed after the maker ("Renault · France"); a non-string or blank value would print as junk or vanish.
+  if (d.country !== undefined && (typeof d.country !== 'string' || !d.country.trim())) err(f, 'country must be a non-empty string when set');
+  if (newest && d.country === undefined) warn(f, 'no country; set it (e.g. "Japan") so the maker line on the page says where the car comes from');
   if (newest && typeof d.photoQuery === 'string' && typeof d.maker === 'string' && plain(d.maker) && !` ${plain(d.photoQuery)} `.includes(` ${plain(d.maker)} `)) warn(f, `photoQuery "${d.photoQuery}" does not mention the maker (${d.maker}); Commons titles name it, so the page search needs it`);
   if (newest && typeof d.name === 'string' && typeof d.maker === 'string' && d.maker.trim() && d.name.trim().toLowerCase().startsWith(`${d.maker.trim().toLowerCase()} `)) warn(f, `name "${d.name}" starts with the maker (${d.maker}); the page shows the maker under the name, so drop it (a hyphenated designation like "GAZ-64" is fine)`);
   if (newest && typeof d.name === 'string' && d.name.trim().length > NAME_AIM) warn(f, `name "${d.name}" is ${d.name.trim().length} characters; the heading wraps on a phone past about ${NAME_AIM}, so move the detail into the story or a stat`);
