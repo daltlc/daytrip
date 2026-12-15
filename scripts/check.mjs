@@ -122,6 +122,14 @@ function wikiCanonical(u) {
   const fixed = `https://en.wikipedia.org/wiki/${m[2]}`;
   return fixed === s ? '' : fixed;
 }
+/**
+ * Four-digit years (1880–2049) a text mentions, in order.
+ * @param {string} s
+ * @returns {number[]}
+ */
+function yearsIn(s) {
+  return [...s.matchAll(/\b(18[89]\d|19\d\d|20[0-4]\d)\b/g)].map(m => Number(m[1]));
+}
 /** Words a newest-day hook should stay within; past 30 already warns on every day. */
 const HOOK_AIM = 25;
 
@@ -205,6 +213,12 @@ function checkDay(f, d, newest = false) {
   }
   // `country` is optional and printed after the maker ("Renault · France"); a non-string or blank value would print as junk or vanish.
   if (d.country !== undefined && (typeof d.country !== 'string' || !d.country.trim())) err(f, 'country must be a non-empty string when set');
+  // A slip in `year` shows in the heading; the story and description usually name the car's years, so a year outside them all is suspect. Newest only.
+  if (newest && typeof d.year === 'number' && Number.isInteger(d.year)) {
+    const year = d.year;
+    const ys = yearsIn(`${typeof d.story === 'string' ? d.story : ''} ${typeof d.description === 'string' ? d.description : ''}`);
+    if (ys.length && (year < Math.min(...ys) || year > Math.max(...ys))) warn(f, `year ${year} falls outside the years the story and description mention (${Math.min(...ys)}–${Math.max(...ys)}); check the heading year for a slip, or name it in the text`);
+  }
   if (newest && d.country === undefined) warn(f, 'no country; set it (e.g. "Japan") so the maker line on the page says where the car comes from');
   if (newest && typeof d.photoQuery === 'string' && typeof d.maker === 'string' && plain(d.maker) && !` ${plain(d.photoQuery)} `.includes(` ${plain(d.maker)} `)) warn(f, `photoQuery "${d.photoQuery}" does not mention the maker (${d.maker}); Commons titles name it, so the page search needs it`);
   if (newest && typeof d.name === 'string' && typeof d.maker === 'string' && d.maker.trim() && d.name.trim().toLowerCase().startsWith(`${d.maker.trim().toLowerCase()} `)) warn(f, `name "${d.name}" starts with the maker (${d.maker}); the page shows the maker under the name, so drop it (a hyphenated designation like "GAZ-64" is fine)`);
