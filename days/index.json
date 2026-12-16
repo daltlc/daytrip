@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-16", "name": "León TDI (WTCC)", "year": 2007, "class": "touring", "accent": "#e8562a" },
   { "date": "2026-12-15", "name": "VR-01", "year": 2010, "class": "f1", "accent": "#e3051b" },
   { "date": "2026-12-14", "name": "Rexton DKR", "year": 2019, "class": "offroad", "accent": "#b8202f" },
   { "date": "2026-12-13", "name": "4CV", "year": 1947, "class": "vintage", "accent": "#d9b85c" },

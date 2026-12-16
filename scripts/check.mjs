@@ -123,6 +123,14 @@ function wikiCanonical(u) {
   return fixed === s ? '' : fixed;
 }
 /**
+ * True when a URL has no path beyond `/` and carries a query (`https://site.com/?p=123`): a blog's short link,
+ * which credits as the bare site name in the footer. The article's permalink names the page.
+ * @param {unknown} u
+ */
+function bareQuery(u) {
+  try { const url = new URL(String(u ?? '')); return (url.pathname === '/' || url.pathname === '') && url.search.length > 1; } catch { return false; }
+}
+/**
  * Four-digit years (1880–2049) a text mentions, in order.
  * @param {string} s
  * @returns {number[]}
@@ -302,6 +310,7 @@ function checkDay(f, d, newest = false) {
         if (seen.has(s)) warn(f, `sources[${i}] repeats an earlier URL`);
         seen.add(s);
         if (isUrl(s) && !s.startsWith('https://')) warn(f, `sources[${i}] is not https`);
+        if (isUrl(s) && bareQuery(s)) warn(f, `sources[${i}] "${s}" is a bare query link with no page path; the footer would credit only the site, so use the article's permalink if you know it`);
       });
     }
   } else if (d.sources !== undefined) err(f, 'sources must be an array of URLs');
