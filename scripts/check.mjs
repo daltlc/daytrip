@@ -130,6 +130,15 @@ function wikiCanonical(u) {
 function bareQuery(u) {
   try { const url = new URL(String(u ?? '')); return (url.pathname === '/' || url.pathname === '') && url.search.length > 1; } catch { return false; }
 }
+/** Stat labels that name a measured quantity, whose value must carry a unit (`"620 kg"`, not `"620"`). */
+const MEASURED_LABEL = /\b(?:power|torque|weight|mass|(?:top )?speed|0[–-]\d+(?: mph| km\/h)?|wheelbase|length|width|height|displacement|capacity|battery|range|fuel tank|motor)\b/i;
+/**
+ * True when a stat value has a number but no unit: no letter and no unit symbol (`%`, `°`, `″`, `'`, `"`) anywhere.
+ * @param {string} v
+ */
+function unitless(v) {
+  return /\d/.test(v) && !/[\p{L}%°″'"]/u.test(v);
+}
 /**
  * Four-digit years (1880–2049) a text mentions, in order.
  * @param {string} s
@@ -171,6 +180,7 @@ function checkDay(f, d, newest = false) {
     if (d.stats.length < 3 || d.stats.length > 8) err(f, `stats has ${d.stats.length} items; target 5–7`);
     else if (newest && (d.stats.length < 5 || d.stats.length > 7)) warn(f, `${d.stats.length} stats; docs/SCHEMA.md asks for 5–7`);
     d.stats.forEach((s, i) => { if (!s || typeof s.label !== 'string' || typeof s.value !== 'string' || !s.label || !s.value) err(f, `stats[${i}] needs string label and value`); });
+    d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && typeof s.value === 'string' && MEASURED_LABEL.test(s.label) && unitless(s.value)) warn(f, `stats[${i}] "${s.label}" is "${s.value}" with no unit; docs/SCHEMA.md asks values to carry units ("620 kg", "700 hp")`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && /[()]/.test(s.label)) warn(f, `stats[${i}].label "${s.label}" has parentheses; move the qualifier into "tag"`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && s.label.trim().length > LABEL_AIM) warn(f, `stats[${i}].label "${s.label.trim()}" is ${s.label.trim().length} characters; past about ${LABEL_AIM} it squeezes the value column on a phone, so shorten it and move the detail into the value`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.value === 'string' && s.value.trim().length > VALUE_AIM) warn(f, `stats[${i}].value "${s.value.trim()}" is ${s.value.trim().length} characters; past about ${VALUE_AIM} it wraps to three lines on a phone, so trim it or split it with a tag`); });

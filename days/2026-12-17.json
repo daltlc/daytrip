@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-17",
+  "name": "Puma Rally1",
+  "year": 2022,
+  "maker": "Ford",
+  "country": "United Kingdom",
+  "class": "rally",
+  "hook": "On its very first rally, this hybrid Ford made a 47-year-old the oldest driver ever to win a round of the World Rally Championship.",
+  "story": "It is January 2022, in the mountains above Monaco. The World Rally Championship has gone hybrid, and every car is brand new. Sébastien Loeb is 47. He won nine titles with Citroën, then stepped back. Now he is in an M-Sport Ford Puma, for one rally only. Beside him sits Isabelle Galmiche, who has never won a WRC round. All weekend Loeb trades the lead with Sébastien Ogier, the man who took his crown. Going into Sunday, Ogier is about twenty seconds clear. Then, on the second-to-last stage, Ogier's front-left tyre lets go. Loeb is suddenly back in front. One stage left, and he holds on. The gap at the finish is 10.5 seconds. It is his eighth Monte Carlo win and his eightieth in the championship. It is his first ever in a car that isn't a Citroën. And no one older had ever won a round. The new hybrid era began with an old master.",
+  "description": "The Ford Puma Rally1 is M-Sport's car for the hybrid era of the World Rally Championship, which began in 2022. It borrows the shape of Ford's small Puma crossover over a new safety-cell chassis. A 1.6-litre turbocharged EcoBoost four-cylinder works with a 100 kW electric motor and a 3.9 kWh battery, giving short bursts of extra push. It drives all four wheels through a five-speed gearbox. It won first time out, at the 2022 Monte Carlo Rally, with Sébastien Loeb and Isabelle Galmiche.",
+  "stats": [
+    { "label": "Engine", "value": "1.6 L turbo EcoBoost inline-4" },
+    { "label": "Electric motor", "value": "100 kW boost" },
+    { "label": "Battery", "value": "3.9 kWh" },
+    { "label": "Gearbox", "value": "5-speed semi-automatic" },
+    { "label": "Weight", "value": "1,260 kg minimum (2022)" },
+    { "label": "Wheelbase", "value": "2,600 mm" },
+    { "label": "Debut win", "value": "Monte Carlo, by 10.5 s" }
+  ],
+  "photos": [],
+  "photoQuery": "Ford Puma Rally1",
+  "wikiTitle": "Ford Puma Rally1",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "w": "#f2f2f2",
+      "y": "#ffe27a",
+      "r": "#ff3b3b",
+      "n": "#2b2d33"
+    },
+    "rows": [
+      "................",
+      "....yy.nn.yy....",
+      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaawaaaawaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..abbbbbbbbbba..",
+      "..aaawwnnwwaaa..",
+      "..aallwwwwllaa..",
+      "..aallwkkwllaa..",
+      "..aallwwwwllaa..",
+      "..aabbbbbbbbaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..naaaaaaaaaan..",
+      "..arraaaaaarra..",
+      "..aaaaaaaaaaaa..",
+      ".nnnnnnnnnnnnnn.",
+      ".n............n.",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "snow",
+    "scenery": "mountain",
+    "weather": "snow",
+    "accent": "#2a5db0",
+    "grip": 0.25,
+    "baseSpeed": 1.1,
+    "curve": 0.8,
+    "gears": 5
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ford_Puma_Rally1",
+    "https://kerrymotorsportnews.com/2022/01/18/how-it-works-technical-specification-of-the-new-ford-puma-hybrid-rally1-%ef%bf%bc/",
+    "https://www.motorsportmagazine.com/archive/article/march-2022/15/age-experience-sebastien-loeb-win-at-the-monte-carlo-rally",
+    "https://racer.com/2022/01/23/record-breaking-loeb-snatches-dramatic-wrc-monte-carlo-rally-win/"
+  ]
+}
