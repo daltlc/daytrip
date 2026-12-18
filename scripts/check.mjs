@@ -130,6 +130,14 @@ function wikiCanonical(u) {
 function bareQuery(u) {
   try { const url = new URL(String(u ?? '')); return (url.pathname === '/' || url.pathname === '') && url.search.length > 1; } catch { return false; }
 }
+/**
+ * True when a URL is on a blog repost host (`*.blogspot.com` and its country domains, `*.wordpress.com`),
+ * where press releases are often copied; the original page credits better.
+ * @param {unknown} u
+ */
+function repostHost(u) {
+  try { return /(?:^|\.)(?:blogspot\.[a-z.]+|wordpress\.com)$/i.test(new URL(String(u ?? '')).hostname); } catch { return false; }
+}
 /** Stat labels that name a measured quantity, whose value must carry a unit (`"620 kg"`, not `"620"`). */
 const MEASURED_LABEL = /\b(?:power|torque|weight|mass|(?:top )?speed|0[–-]\d+(?: mph| km\/h)?|wheelbase|length|width|height|displacement|capacity|battery|range|fuel tank|motor)\b/i;
 /**
@@ -320,6 +328,7 @@ function checkDay(f, d, newest = false) {
         if (seen.has(s)) warn(f, `sources[${i}] repeats an earlier URL`);
         seen.add(s);
         if (isUrl(s) && !s.startsWith('https://')) warn(f, `sources[${i}] is not https`);
+        if (isUrl(s) && repostHost(s)) warn(f, `sources[${i}] "${s}" is on a blog repost host; cite the original press or article page instead if you can find it`);
         if (isUrl(s) && bareQuery(s)) warn(f, `sources[${i}] "${s}" is a bare query link with no page path; the footer would credit only the site, so use the article's permalink if you know it`);
       });
     }

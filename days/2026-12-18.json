@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "name": "ZF01 (Riley & Scott Mk III)",
+  "year": 2005,
+  "maker": "JL",
+  "country": "Brazil",
+  "class": "lemans",
+  "hook": "Brazil's licence-built V8 prototype was the quickest car at the Mil Milhas three years running, and it never won the race.",
+  "story": "Picture Interlagos in January. The Mil Milhas, a thousand miles around São Paulo's old circuit, has run since 1956. In 2004 a new car rolls out. It is called the ZF, and it is a Brazilian copy of an American winner, the Riley & Scott Mk III, built under licence by the team now known as Giaffone Racing. Behind the driver sits a 358 cubic inch Chevrolet V8. It takes pole on its debut. Then the race goes wrong, and it is classified 46th. A year later it is back, on pole again. Tony Kanaan, the reigning IndyCar champion, shares the driving. This time it lasts the distance and finishes second. So close. In 2006 it is the fastest car in practice once more. But on race day the big Chevrolet gives up, and the GT cars take the win. Three tries. Three times the quickest car there. No victory. Its lap times stayed the best for a Brazilian-built car until a new generation of endurance racers arrived.",
+  "description": "The ZF01 is a Brazilian-built version of the Riley & Scott Mk III, an American open-top sports prototype. It was made under licence by JL, the outfit now called Giaffone Racing, and it raced in Brazil from 2004 to 2006, mostly at Interlagos. A Chevrolet V8 sat behind the cockpit, driving the rear wheels. For a few seasons it was the fastest thing in Brazilian endurance racing, and it set lap records for a home-built car that lasted for years.",
+  "stats": [
+    { "label": "Engine", "value": "Chevrolet V8, 358 cu in" },
+    { "label": "Based on", "value": "Riley & Scott Mk III" },
+    { "label": "Built by", "value": "JL (now Giaffone Racing), under licence" },
+    { "label": "Raced", "value": "2004–2006" },
+    { "label": "Mil Milhas poles", "value": "2 (2004, 2005)" },
+    { "label": "Best result", "value": "2nd, Mil Milhas 2005" }
+  ],
+  "photos": [],
+  "photoQuery": "JL ZF01",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "g": "#1f8a4c", "k": "#111318", "w": "#f2f2f2", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      "......aaaa......",
+      ".....aaaaaa.....",
+      "....aaaaaaaa....",
+      ".kkaaaaggaaaakk.",
+      ".kkaaaaggaaaakk.",
+      ".kkaaaaggaaaakk.",
+      "...aaaaggaaaa...",
+      "...aaaaggaaaa...",
+      "...aabbbbbbaa...",
+      "...aakkkkkkaa...",
+      "...aakkwwkkaa...",
+      "...aakkwwkkaa...",
+      "...aaakkkkaaa...",
+      "...aaaaggaaaa...",
+      "...aaaaggaaaa...",
+      ".kkaaaaggaaaakk.",
+      ".kkaaaaggaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaaaaaaaa...",
+      "..arraaaaaarra..",
+      "...aaaaaaaaaa...",
+      ".kkkkkkkkkkkkkk.",
+      "kkkkkkkkkkkkkkkk",
+      ".k............k."
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#f2c230",
+    "grip": 0.8,
+    "baseSpeed": 1.2,
+    "curve": 0.6
+  },
+  "sources": [
+    "https://nivelandoaengenharia.com.br/en/blog/2024/03/30/zf01-the-brazilian-take-on-the-rileyscott-mk-iii/",
+    "https://www.racingsportscars.com/chassis/results/ZF-01%23.html",
+    "https://autoentusiastas.com.br/2025/02/a-ultima-grande-mil-milhas-brasileiras-2006/",
+    "https://en.wikipedia.org/wiki/Tony_Kanaan"
+  ]
+}
