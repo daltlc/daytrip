@@ -146,6 +146,14 @@ function repostHost(u) {
 function mangledUrl(u) {
   return /%ef%bf%b[cd]/i.test(String(u ?? '')) || /[\uFFFC\uFFFD]/.test(String(u ?? ''));
 }
+/**
+ * True when a URL's path ends in `about:blank` (search results sometimes return `.../article/about:blank`),
+ * which would credit a broken page in the footer.
+ * @param {unknown} u
+ */
+function blankTail(u) {
+  try { return /about:blank\/?$/i.test(decodeURIComponent(new URL(String(u ?? '')).pathname)); } catch { return /about:blank\/?$/i.test(String(u ?? '')); }
+}
 /** Stat labels that name a measured quantity, whose value must carry a unit (`"620 kg"`, not `"620"`). */
 const MEASURED_LABEL = /\b(?:power|torque|weight|mass|(?:top )?speed|0[–-]\d+(?: mph| km\/h)?|wheelbase|length|width|height|displacement|capacity|battery|range|fuel tank|motor)\b/i;
 /**
@@ -338,6 +346,7 @@ function checkDay(f, d, newest = false) {
         if (isUrl(s) && !s.startsWith('https://')) warn(f, `sources[${i}] is not https`);
         if (isUrl(s) && repostHost(s)) warn(f, `sources[${i}] "${s}" is on a blog repost host; cite the original press or article page instead if you can find it`);
         if (isUrl(s) && mangledUrl(s)) warn(f, `sources[${i}] "${s}" contains a mangled character (%EF%BF%BD or %EF%BF%BC); find the page's clean permalink`);
+        if (isUrl(s) && blankTail(s)) warn(f, `sources[${i}] "${s}" ends in about:blank, a broken link from a search result; drop that tail and cite the article's own URL`);
         if (isUrl(s) && bareQuery(s)) warn(f, `sources[${i}] "${s}" is a bare query link with no page path; the footer would credit only the site, so use the article's permalink if you know it`);
       });
     }
