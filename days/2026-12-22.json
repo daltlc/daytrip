@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "name": "Datsun 15 Roadster",
+  "year": 1936,
+  "maker": "Nissan",
+  "country": "Japan",
+  "class": "jdm",
+  "hook": "This little roadster had just 16 horsepower, and it came off the first factory in Japan built to make a whole car under one roof.",
+  "story": "Go back to Yokohama in the spring of 1935. A new factory by the water does something no plant in Japan has done before. It makes the whole car in one place, from the parts to final assembly. It has the first belt conveyor ever installed in the country. An American engineer, William Gorham, helps lead the work. The first car down that line is the Datsun 14. A year later, in May 1936, its successor arrives: the 15. From the outside you can barely tell them apart. The change is inside the tiny engine. A little more compression buys one more horsepower, for sixteen in all. The roadster weighs about 500 kilograms, so that is enough. Flat out, you are doing 80 kilometres an hour. You could order a sedan, a phaeton, a coupe, or this open two-seater. That year Yokohama turned out 8,353 vehicles. Most stayed at home. Just 87 of the 15s went abroad. Within a year the 16 took over, almost the same car underneath.",
+  "description": "The Datsun 15 is a small car Nissan built at its Yokohama plant from May 1936 to April 1937. It replaced the Datsun 14 and kept its looks, but a higher compression ratio lifted the 722 cc side-valve four to 16 PS. It came as a sedan, phaeton, coupe and roadster, with a three-speed gearbox and a 2,005 mm wheelbase. Most were sold in Japan. The Datsun 16 that followed was mechanically almost identical.",
+  "stats": [
+    { "label": "Engine", "value": "722 cc side-valve inline-4 (Type 7)" },
+    { "label": "Power", "value": "16 PS @ 3,600 rpm" },
+    { "label": "Top speed", "value": "80 km/h" },
+    { "label": "Weight", "value": "500 kg" },
+    { "label": "Wheelbase", "value": "2,005 mm" },
+    { "label": "Gearbox", "value": "3-speed manual" },
+    { "label": "Built", "value": "May 1936 – April 1937" }
+  ],
+  "photos": [],
+  "photoQuery": "Nissan Datsun 15",
+  "wikiTitle": "Datsun Type 15",
+  "sprite": {
+    "w": 16, "h": 24,
+    "palette": { "a": "ACCENT", "l": "ACCENT_LIGHT", "k": "#111318", "w": "#e8e2cf", "b": "#8fd3ff", "r": "#ff3b3b" },
+    "rows": [
+      "......wwww......",
+      ".....aaaaaa.....",
+      ".kk..aaaaaa..kk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kk.aaaaaaaa.kk.",
+      ".....aaaaaa.....",
+      ".....alllla.....",
+      ".....aaaaaa.....",
+      "....bbbbbbbb....",
+      "....aaaaaaaa....",
+      "...aakkkkkkaa...",
+      "...aakkkkkkaa...",
+      "...aakkkkkkaa...",
+      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "...aaaaaaaaaa...",
+      "...raaaaaaaar...",
+      "....aaaaaaaa....",
+      ".....kkkkkk.....",
+      ".....kkkkkk.....",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "crate",
+    "scenery": "city",
+    "accent": "#2f6b3f",
+    "baseSpeed": 0.8,
+    "grip": 0.45,
+    "gears": 3,
+    "curve": 0.5,
+    "stars": [250, 650, 1200]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Datsun_Type_15",
+    "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_15_roadster_green.html",
+    "https://www.nissan-global.com/EN/COMPANY/PROFILE/HERITAGE/HISTORY/",
+    "https://www.nissan-global.com/EN/COMPANY/PROFILE/HERITAGE/1930/"
+  ]
+}

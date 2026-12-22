@@ -131,6 +131,20 @@ function bareQuery(u) {
   try { const url = new URL(String(u ?? '')); return (url.pathname === '/' || url.pathname === '') && url.search.length > 1; } catch { return false; }
 }
 /**
+ * A comparison key for a source URL: host lowercased without `www.`, path percent-decoded
+ * (so `%5F` and `_` agree) and without a trailing slash, query kept, fragment dropped.
+ * Two sources with one key are the same page written two ways. Null when it does not parse.
+ * @param {unknown} u
+ */
+function pageKey(u) {
+  try {
+    const url = new URL(String(u ?? ''));
+    let p = url.pathname;
+    try { p = decodeURIComponent(p); } catch { /* keep it encoded */ }
+    return `${url.hostname.toLowerCase().replace(/^www\./, '')}${p.replace(/\/+$/, '')}${url.search}`;
+  } catch { return null; }
+}
+/**
  * True when a URL is on a blog repost host (`*.blogspot.com` and its country domains, `*.wordpress.com`),
  * where press releases are often copied; the original page credits better.
  * @param {unknown} u
@@ -352,6 +366,7 @@ function checkDay(f, d, newest = false) {
       d.sources.forEach((s, i) => {
         if (typeof s !== 'string') return;
         if (seen.has(s)) warn(f, `sources[${i}] repeats an earlier URL`);
+        else { const key = pageKey(s), j = key ? (d.sources ?? []).findIndex((t, k) => k < i && typeof t === 'string' && t !== s && pageKey(t) === key) : -1; if (j >= 0) warn(f, `sources[${i}] "${s}" is the same page as sources[${j}] written another way (www., a trailing slash, a #fragment or a percent-escape like %5F); keep one, since the footer would credit it twice`); }
         seen.add(s);
         if (isUrl(s) && !s.startsWith('https://')) warn(f, `sources[${i}] is not https`);
         if (isUrl(s) && repostHost(s)) warn(f, `sources[${i}] "${s}" is on a blog repost host; cite the original press or article page instead if you can find it`);
