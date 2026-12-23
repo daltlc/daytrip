@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "name": "Camry (Furniture Row No. 78)",
+  "year": 2017,
+  "maker": "Toyota",
+  "country": "United States",
+  "class": "muscle",
+  "hook": "The team that won NASCAR's 2017 title worked out of an old water bed store in Denver, far from the sport's North Carolina heartland.",
+  "story": "Picture a NASCAR garage. You probably picture North Carolina, where nearly every big team lives. Furniture Row Racing lived in Denver, Colorado, in a building that once sold water beds. The owner, Barney Visser, ran a chain of furniture stores. He started the team in 2005, and for years people said Denver was the wrong place to race from. Then in 2016 the team switched to Toyota and signed a technical alliance with Joe Gibbs Racing, which built its chassis. Martin Truex Jr. was the driver. In 2017 his number 78 Camry was the car to beat. He won eight races. He led 2,253 laps, the most in the series. He took 19 stage wins, more than anyone. The title came down to the last race, at Homestead-Miami. Truex held off Kyle Busch, driving for Gibbs itself, and won by 0.681 seconds. A team from the Rockies had beaten the giants. One year later, short of a sponsor, it closed its doors.",
+  "description": "This is the Toyota Camry stock car that Furniture Row Racing ran as number 78 in the 2017 NASCAR Cup Series, with Martin Truex Jr. driving. Under the Camry-shaped body sits a tube-frame chassis and a 358 cubic inch pushrod V8. The Denver team bought chassis and support from Joe Gibbs Racing. Truex won eight races and the championship, the team's first. Furniture Row closed after the 2018 season.",
+  "stats": [
+    {
+      "label": "Engine",
+      "value": "358 cu in (5.9 L) pushrod V8"
+    },
+    {
+      "label": "Power",
+      "value": "about 725 hp"
+    },
+    {
+      "label": "Wins",
+      "value": "8 (2017 season)"
+    },
+    {
+      "label": "Stage wins",
+      "value": "19"
+    },
+    {
+      "label": "Laps led",
+      "value": "2,253"
+    },
+    {
+      "label": "Title margin",
+      "value": "0.681 s at Homestead-Miami"
+    }
+  ],
+  "photos": [],
+  "photoQuery": "Toyota Camry Furniture Row",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "n": "#2a2d34",
+      "a": "ACCENT",
+      "w": "#f2f2f2",
+      "k": "#0b0c0f",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b",
+      "g": "#9aa0aa"
+    },
+    "rows": [
+      ".....nnnnnn.....",
+      "....nnnnnnnn....",
+      "...nnaannaann...",
+      ".kknnaannaannkk.",
+      ".kknnaannaannkk.",
+      ".kknnnnnnnnnnkk.",
+      "..nnnnwwwwnnnn..",
+      "..nnnnwnnwnnnn..",
+      "..nnbbbbbbbbnn..",
+      "..nbbbbbbbbbbn..",
+      "..ngnnnnnnnngn..",
+      "..ngnwwwwwwngn..",
+      "..ngnwaaaawngn..",
+      "..ngnwwwwwwngn..",
+      "..nnbbbbbbbbnn..",
+      ".kknnnnnnnnnnkk.",
+      ".kknnaannaannkk.",
+      ".kknnaannaannkk.",
+      "...nnaannaann...",
+      "..nrrnnnnnnrrn..",
+      "...nnnnnnnnnn...",
+      "..aaaaaaaaaaaa..",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#d0202e",
+    "baseSpeed": 1.15,
+    "grip": 0.55,
+    "gears": 4,
+    "curve": 0.4
+  },
+  "sources": [
+    "https://www.nascar.com/news-media/2017/11/19/martin-truex-jr-2017-champion-homestead-miami/",
+    "https://www.nbcsports.com/nascar/news/2017-season-in-review-martin-truex-jr",
+    "https://us.motorsport.com/nascar-cup/news/nascar-furniture-row-racing-truex-967008/3052792/",
+    "https://www.carscoops.com/2017/01/the-new-toyota-camry-gets-its-59-liter/"
+  ]
+}

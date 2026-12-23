@@ -46,12 +46,26 @@ function fmtDate(date) {
   return Number.isNaN(parsed.getTime()) ? date : parsed.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
 }
 
+/**
+ * The browser-tab title: year, maker and name ("2020 Aspark Owl — Daytrip"), since the page heading drops the maker
+ * and a bare "Owl" in a tab or a bookmark says little. The maker is left out when it is missing or blank, or when the
+ * name already starts with it as a word ("Ford RS200").
+ * @param {DayFile} day
+ * @returns {string}
+ */
+function tabTitle(day) {
+  const maker = typeof day.maker === 'string' ? day.maker.trim() : '';
+  const name = String(day.name ?? '').trim();
+  const named = maker && (name.toLowerCase() === maker.toLowerCase() || name.toLowerCase().startsWith(`${maker.toLowerCase()} `));
+  return [day.year, maker && !named ? maker : '', name].filter(Boolean).join(' ') + ' — Daytrip';
+}
+
 /* ---------- page ---------- */
 /** @param {DayFile} day */
 function render(day) {
   const accent = day.game?.accent ?? DEFAULT_ACCENT;
   applyTheme(accent);
-  document.title = `${day.year ? `${day.year} ` : ''}${day.name} — Daytrip`;
+  document.title = tabTitle(day);
 
   const hookSpans = sentenceSpans(day.hook);
   const storySpans = sentenceSpans(day.story);

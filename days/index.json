@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-23", "name": "Camry (Furniture Row No. 78)", "year": 2017, "class": "muscle", "accent": "#d0202e" },
   { "date": "2026-12-22", "name": "Datsun 15 Roadster", "year": 1936, "class": "jdm", "accent": "#2f6b3f" },
   { "date": "2026-12-21", "name": "575 GTC", "year": 2003, "class": "gt3", "accent": "#d01f1f" },
   { "date": "2026-12-20", "name": "PV36 Carioca", "year": 1935, "class": "road", "accent": "#7a2632" },

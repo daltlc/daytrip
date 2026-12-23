@@ -144,3 +144,4 @@ Ideas, roughly in order of payoff:
 23. ~~The garage count in the heading~~ — done 2026-10-09: a live count line that also says what a filter is showing, see the garage count bullet above.
 24. ~~A small tag on a stat label~~ — done 2026-10-10: optional `stats[].tag`, see the stat tags bullet above.
 25. ~~A "Surprise me" link on the day page~~ — done 2026-10-15: index fetched on tap, skips the day on screen, see the day-page surprise bullet above.
+- Tab title (`page.js` → `tabTitle`) — the browser tab reads year, maker and name ("2020 Aspark Owl — Daytrip"), since the heading leaves the maker to the line under it and a bare "Owl" in a tab or bookmark says little. The maker is dropped when it is missing or blank, or when the name already starts with it as a word ("Ford RS200"), so no day says it twice. No new field: it reads `maker`, which every day has.
