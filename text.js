@@ -45,3 +45,19 @@ export function splitSentences(raw) {
   if (tail) out.push(tail);
   return out;
 }
+
+/**
+ * A car's full title: year, maker and name ("2020 Aspark Owl"), shared by the tab title and the garage rows.
+ * The maker is dropped when it is missing or blank, or when the name already starts with it as a word
+ * ("Ford RS200"), so no car says it twice.
+ * @param {{ year?: number, maker?: string, name?: string }} car
+ * @returns {string}
+ */
+export function carTitle(car) {
+  const maker = typeof car.maker === 'string' ? car.maker.trim() : '';
+  const name = String(car.name ?? '').trim();
+  const low = name.toLowerCase();
+  const m = maker.toLowerCase();
+  const named = maker && (low === m || low.startsWith(`${m} `));
+  return [car.year, maker && !named ? maker : '', name].filter(Boolean).join(' ');
+}

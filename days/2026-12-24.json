@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-24",
+  "name": "Special (CLK 5)",
+  "year": 1936,
+  "maker": "Allard",
+  "country": "United Kingdom",
+  "class": "offroad",
+  "hook": "The first Allard was built in 18 days and nights from a crashed Ford coupé and the tail of a Grand Prix Bugatti.",
+  "story": "In March 1936, a young Londoner had a problem and a deadline. Sydney Allard wanted a car that could climb muddy hills, and the Coventry Cup Trial was only weeks away. So he bought a crashed Ford V8 coupé. He kept its engine and nearly all of its mechanical parts. For the body he used the scuttle and tail of a Grand Prix Bugatti. Eighteen days and nights later, CLK 5 rolled out. It was crude. It was light. It sat more than nine inches off the ground, and its V8 pulled hard at walking pace. In those years MG and Singer backed whole teams of nimble little sports cars. A special from a wrecked Ford was not supposed to beat them. It did, often enough to become the sensation of the trials scene. Allard did not even keep it. Guy Warburton talked him into selling, and by 1941 Warburton counted 83 awards in 53 events, 19 of them best performances. People started asking Allard for copies. He went on to build cars for a living.",
+  "description": "CLK 5 is the first Allard Special, a one-off trials car that Sydney Allard built in early 1936. Trials were muddy hill events where the aim was to climb steep, slippery sections without stopping. CLK 5 used the engine and most of the mechanical parts of a damaged 1934 Ford Model 40 V8, with bodywork from a two-seater Bugatti. Its success brought requests for replicas, which led to the later Allard Specials and, after the war, the Allard Motor Company.",
+  "stats": [
+    {
+      "label": "Engine",
+      "value": "Ford side-valve V8"
+    },
+    {
+      "label": "Wheelbase",
+      "value": "8 ft 4 in"
+    },
+    {
+      "label": "Ground clearance",
+      "value": "over 9 in"
+    },
+    {
+      "label": "Build time",
+      "value": "18 days"
+    },
+    {
+      "label": "Awards",
+      "value": "83 in 53 events"
+    },
+    {
+      "label": "Best performances",
+      "value": "19"
+    }
+  ],
+  "photos": [],
+  "photoQuery": "Allard Special CLK 5",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "k": "#0b0c0f",
+      "g": "#c9ccd1",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b",
+      "t": "#5a3a22"
+    },
+    "rows": [
+      "......gggg......",
+      "......gaag......",
+      ".kkk..aaaa..kkk.",
+      ".kkk.aaaaaa.kkk.",
+      ".kkk.aallaa.kkk.",
+      ".kkk.aallaa.kkk.",
+      ".....aallaa.....",
+      ".....aallaa.....",
+      "....aaaaaaaa....",
+      "....abbbbbba....",
+      "....aaaaaaaa....",
+      "....attaatta....",
+      "....attaatta....",
+      "....aaaaaaaa....",
+      "....aaaaaaaa....",
+      ".kkk.aaaaaa.kkk.",
+      ".kkk.aaaaaa.kkk.",
+      ".kkk.aaaaaa.kkk.",
+      ".kkk.aaaaaa.kkk.",
+      ".....raaaar.....",
+      "......aaaa......",
+      "......kkkk......",
+      ".....kkkkkk.....",
+      "......kkkk......"
+    ]
+  },
+  "game": {
+    "obstacle": "puddle",
+    "scenery": "forest",
+    "accent": "#5b7fa6",
+    "baseSpeed": 0.85,
+    "grip": 0.65,
+    "curve": 0.7,
+    "stars": [
+      250,
+      650,
+      1200
+    ]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Allard_Specials",
+    "https://www.allardownersclub.org/the-allard-pre-war-specials/clk-5/",
+    "https://www.motorsportmagazine.com/archive/article/november-2001/72/devoted-to-speed",
+    "https://www.motorsportmagazine.com/archive/article/september-1990/50/veteran-to-classic-27/"
+  ]
+}

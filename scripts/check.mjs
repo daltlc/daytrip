@@ -403,6 +403,8 @@ if (index) {
         const day = /** @type {DayFile | null} */ (readJson(`days/${e.date}.json`));
         // The garage lists from the index alone, so it must say what the day page says.
         if (day) for (const k of /** @type {const} */ (['name', 'year', 'class'])) if (e[k] !== day[k]) err('days/index.json', `entry ${e.date}: ${k} ${JSON.stringify(e[k])} does not match ${JSON.stringify(day[k])} in days/${e.date}.json`);
+        // Optional maker (garage rows name it, as the tab title does); when present it must match the day file.
+        if (e.maker !== undefined && (typeof e.maker !== 'string' || (day && e.maker !== day.maker))) err('days/index.json', `entry ${e.date}: maker ${JSON.stringify(e.maker)} does not match ${JSON.stringify(day?.maker)} in days/${e.date}.json`);
         if (e.accent !== undefined) {
           if (typeof e.accent !== 'string' || !HEX_COLOR.test(e.accent)) err('days/index.json', `entry ${e.date}: accent must be #rrggbb`);
           else if (day && day.game?.accent?.toLowerCase() !== e.accent.toLowerCase()) err('days/index.json', `entry ${e.date}: accent ${e.accent} does not match game.accent in days/${e.date}.json`);

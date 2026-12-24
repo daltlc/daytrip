@@ -3,6 +3,7 @@
 /** @import { IndexEntry } from './types.js' */
 import { el, must } from './dom.js';
 import { classLabel } from './classes.js';
+import { carTitle } from './text.js';
 import { recentPicks, rememberPick } from './storage.js';
 
 const HEX_COLOR = /^#[0-9a-f]{6}$/i;
@@ -99,7 +100,7 @@ function row(day) {
   return el('li', {}, el('a', { href },
     el('span', { class: 'g-date' }, day.date),
     swatchFor(day),
-    el('span', { class: 'g-name' }, day.year ? `${day.year} ${day.name}` : day.name),
+    el('span', { class: 'g-name' }, carTitle(day)),
     el('span', { class: 'badge' }, day.class)));
 }
 

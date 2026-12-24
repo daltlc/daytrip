@@ -6,7 +6,7 @@ import { el, must, ctx2d, present } from './dom.js';
 import { Game } from './game.js';
 import { buildSprite } from './render.js';
 import { getJson, setJson, recentPicks, rememberPick } from './storage.js';
-import { splitSentences } from './text.js';
+import { splitSentences, carTitle } from './text.js';
 import { classLabel } from './classes.js';
 import { findPhotos, licenseDeed } from './photos.js';
 import { applyTheme } from './theme.js';
@@ -54,10 +54,7 @@ function fmtDate(date) {
  * @returns {string}
  */
 function tabTitle(day) {
-  const maker = typeof day.maker === 'string' ? day.maker.trim() : '';
-  const name = String(day.name ?? '').trim();
-  const named = maker && (name.toLowerCase() === maker.toLowerCase() || name.toLowerCase().startsWith(`${maker.toLowerCase()} `));
-  return [day.year, maker && !named ? maker : '', name].filter(Boolean).join(' ') + ' — Daytrip';
+  return `${carTitle(day)} — Daytrip`;
 }
 
 /* ---------- page ---------- */
