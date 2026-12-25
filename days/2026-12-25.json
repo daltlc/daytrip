@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "name": "Concept Car (Mk I)",
+  "year": 1998,
+  "maker": "aXcess Australia",
+  "country": "Australia",
+  "class": "concept",
+  "hook": "This Australian concept car was not built by a carmaker, but by about 130 parts suppliers who wanted the world's car factories to notice them.",
+  "story": "In 1993, a Melbourne designer named Gary Millard had a cheeky idea. Australia made good car parts. The world's big carmakers rarely noticed. So why not build a whole car to prove the point? Not for a factory. For the parts makers themselves. About 130 local component firms and designers signed on, most of them giving their work in kind. Millard Design Australia pulled it all together. Once the build began, it took just twelve months from concept to finished car. Under the bonnet sat something no major maker would risk: a supercharged two-stroke six from Orbital. On 9 February 1998, the car was unveiled at Parliament House in Canberra. Then it went to Detroit, to the Society of Automotive Engineers congress, right in the home town of the giants. It was never for sale. Silicon Chip magazine called it \"a component showroom on wheels.\" Its backers later claimed the publicity helped win 1.25 billion Australian dollars in export orders over five years.",
+  "description": "The aXcess Australia concept car is a one-off, fully working show car launched in February 1998. Designer Gary Millard conceived it in 1993, and Millard Design Australia built it with in-kind support from about 130 independent Australian component makers and designers. It used a supercharged two-stroke inline six from the Orbital Engine Corporation and a four-speed automatic with a manual mode. A second, hybrid version followed with technology from CSIRO. Both cars are in the collection of Museums Victoria.",
+  "stats": [
+    {
+      "label": "Engine",
+      "value": "Supercharged two-stroke inline six"
+    },
+    {
+      "label": "Gearbox",
+      "value": "4-speed automatic, manual mode"
+    },
+    {
+      "label": "Top speed",
+      "value": "close to 240 km/h (estimated)"
+    },
+    {
+      "label": "Length",
+      "value": "4,260 mm"
+    },
+    {
+      "label": "Width",
+      "value": "1,980 mm"
+    },
+    {
+      "label": "Height",
+      "value": "1,800 mm"
+    },
+    {
+      "label": "Build time",
+      "value": "12 months"
+    }
+  ],
+  "photos": [],
+  "photoQuery": "aXcess Australia concept car",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
+      "k": "#0b0c0f",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b",
+      "w": "#f2f2f2"
+    },
+    "rows": [
+      "................",
+      ".....aaaaaa.....",
+      "...waaaaaaaaw...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaallllaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..abbbbbbbbbba..",
+      "..abbbbbbbbbba..",
+      "..abbbbbbbbbba..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      "..aallllllllaa..",
+      ".kkallllllllakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkabbbbbbbbakk.",
+      "..abbbbbbbbbba..",
+      "..aaaaaaaaaaaa..",
+      "..rraaaaaaaarr..",
+      "...aaaaaaaaaa...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "cone",
+    "scenery": "city",
+    "accent": "#2a8a8f",
+    "curve": 0.5
+  },
+  "sources": [
+    "https://collections.museumsvictoria.com.au/items/289292",
+    "https://www.siliconchip.com.au/Issue/SC/1998/May/Australia%27s+Revolutionary+Concept+Car",
+    "https://www.caradvice.com.au/caradvice/drive-flashback-1997-aussie-car-goes-global/",
+    "https://www.allcarindex.com/concept/australia/csiro/axcess-australia-mk-i"
+  ]
+}

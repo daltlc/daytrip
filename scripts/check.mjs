@@ -414,6 +414,8 @@ if (index) {
     for (const n of dayFiles) if (!dates.includes(n.replace('.json', ''))) err('days/index.json', `missing entry for days/${n}`);
     // Back-to-back days in similar colours look alike in the garage and the game; newest only.
     const [cur, prev] = entries;
+    // Every entry carries a maker since 2026-12-24; the newest one missing it means the garage row quietly drops back to year and name.
+    if (cur && cur.maker === undefined) warn('days/index.json', `entry ${cur.date}: no maker; copy it from days/${cur.date}.json so the garage row names it`);
     if (cur && prev && typeof cur.accent === 'string' && typeof prev.accent === 'string' && HEX_COLOR.test(cur.accent) && HEX_COLOR.test(prev.accent)) {
       const gap = rgbDistance(cur.accent, prev.accent);
       if (gap < ACCENT_NEAR) warn('days/index.json', `entry ${cur.date}: accent ${cur.accent} is close to the previous day's ${prev.accent} (distance ${Math.round(gap)}, aim for ${ACCENT_NEAR}+); pick a colour that sets the day apart`);
