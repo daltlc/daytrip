@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "name": "RB12",
+  "year": 2016,
+  "maker": "Red Bull",
+  "country": "Austria",
+  "class": "f1",
+  "hook": "The first time Max Verstappen raced this car, he won, and at 18 he became the youngest Grand Prix winner Formula One had ever seen.",
+  "story": "Picture Barcelona in May 2016. A Dutch teenager has just been moved up from Toro Rosso, Red Bull's junior team. He swaps seats with Daniil Kvyat, and he gets about ten days to settle in. Nobody expects much. Mercedes have won almost everything. Then, on the opening lap, the two Mercedes drivers collide. Lewis Hamilton runs onto the grass, slides into Nico Rosberg, and both cars end up in the gravel. Suddenly the race is open. Daniel Ricciardo leads at first in the other Red Bull. The team splits its strategy, and midway through, Verstappen finds himself in front. Behind him is Kimi Räikkönen, a world champion, in a Ferrari. For the final laps the gap barely moves. Verstappen does not crack. He crosses the line 0.616 seconds clear. He is 18 years old. The previous record belonged to Sebastian Vettel, who had won at 21. Verstappen beat it by more than two years, in his very first race for the team.",
+  "description": "The Red Bull RB12 was Red Bull Racing's car for the 2016 Formula One season. It used a 1.6-litre turbocharged V6 hybrid built by Renault and badged as a TAG Heuer, after the two companies' relationship soured. Daniel Ricciardo, Daniil Kvyat and Max Verstappen drove it. It won twice: Verstappen's debut victory at the Spanish Grand Prix and a one-two in Malaysia. Red Bull finished second in the constructors' championship, ahead of Ferrari.",
+  "stats": [
+    { "label": "Engine", "value": "1.6 L V6 turbo hybrid, Renault-built" },
+    { "label": "Layout", "value": "Mid-engine, rear-wheel drive" },
+    { "label": "Weight", "value": "702 kg" },
+    { "label": "Record", "value": "Youngest F1 winner, aged 18" },
+    { "label": "Margin", "value": "0.616 s over Räikkönen in Spain" },
+    { "label": "Wins", "value": "2 (Spain, Malaysia)" },
+    { "label": "Result", "value": "2nd, 2016 constructors" }
+  ],
+  "photos": [],
+  "photoQuery": "Red Bull RB12",
+  "wikiTitle": "Red Bull RB12",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "n": "#1b2a52",
+      "y": "#ffc906",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      ".aaaaaaaaaaaaaa.",
+      ".n.....yy.....n.",
+      "......nyyn......",
+      ".kk...nnnn...kk.",
+      ".kk..nnnnnn..kk.",
+      ".kk..nnaann..kk.",
+      ".kk..nnnnnn..kk.",
+      "......nbbn......",
+      ".....nbbbbn.....",
+      ".....nkkkkn.....",
+      ".....nnyynn.....",
+      "....nnnnnnnn....",
+      "...nnaannaann...",
+      "...nnaannaann...",
+      "....nnnnnnnn....",
+      ".kk..nnnnnn..kk.",
+      ".kk..nnyynn..kk.",
+      ".kk..nnnnnn..kk.",
+      ".kk..nnnnnn..kk.",
+      "......nrrn......",
+      ".nnnnnnnnnnnnnn.",
+      "aaaaaaaaaaaaaaaa",
+      ".n............n.",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#d8203c",
+    "grip": 1,
+    "baseSpeed": 1.3,
+    "curve": 0.5,
+    "gears": 8
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_Bull_RB12",
+    "https://www.formula1.com/en/latest/article/f1-spain-verstappen-f1-history-youngest-stats.LFhzbWMNxn01oCmpqTue9.LFhzbWMNxn01oCmpqTue9",
+    "https://motorsport.com/f1/news/spanish-gp-verstappen-takes-shock-win-as-mercedes-duo-collide-736979/",
+    "https://www.f1-fansite.com/f1-cars/red-bull-rb12-specifications-information/"
+  ]
+}

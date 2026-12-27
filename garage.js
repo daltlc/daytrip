@@ -12,6 +12,8 @@ const HEX_COLOR = /^#[0-9a-f]{6}$/i;
 let shown = [];
 /** The class filter that is on ('' for all), so the surprise link can name it. */
 let shownClass = '';
+/** The search box's text, trimmed and lower-cased ('' for none): matched against each row's `carTitle()`. */
+let shownQuery = '';
 /** Puts the surprise link back to its plain label; `show()` calls it whenever the filter changes the list. */
 let resetSurprise = () => {};
 
@@ -105,16 +107,26 @@ function row(day) {
 }
 
 /**
- * The line under the heading: how many cars, and how many of them a filter is showing.
+ * The line under the heading: how many cars, and how many of them a filter or search is showing.
  * @param {number} shown
  * @param {number} total
  * @param {string} cls the active class, or '' for all
+ * @param {string} [query] the search text, or '' for none
  * @returns {string}
  */
-function countLine(shown, total, cls) {
+function countLine(shown, total, cls, query = '') {
   const cars = total === 1 ? 'car' : 'cars';
-  return cls ? `${shown} of ${total} ${cars} · ${classLabel(cls)}, newest first.` : `${total} ${cars} so far, newest first.`;
+  const what = [cls ? classLabel(cls) : '', query ? `“${query}”` : ''].filter(Boolean).join(', ');
+  return what ? `${shown} of ${total} ${cars} · ${what}, newest first.` : `${total} ${cars} so far, newest first.`;
 }
+
+/**
+ * Does this row's title ("1936 Allard Special (CLK 5)") contain the search text? Empty text matches every row.
+ * @param {IndexEntry} day
+ * @param {string} query trimmed and lower-cased
+ * @returns {boolean}
+ */
+const matches = (day, query) => !query || carTitle(day).toLowerCase().includes(query);
 
 /**
  * Filter chips: "all" plus every class in the list, in order of first appearance (newest first).
@@ -137,11 +149,12 @@ function filters(days, list, count) {
   /** @type {HTMLButtonElement[]} */
   const chips = [];
   const show = () => {
-    shown = current ? days.filter(d => d.class === current) : days;
+    shown = days.filter(d => (!current || d.class === current) && matches(d, shownQuery));
     shownClass = current;
     resetSurprise();
-    list.replaceChildren(...shown.map(row));
-    if (count) count.textContent = countLine(shown.length, days.length, current);
+    if (shown.length) list.replaceChildren(...shown.map(row));
+    else list.replaceChildren(el('li', { class: 'muted' }, 'No car matches that search.'));
+    if (count) count.textContent = countLine(shown.length, days.length, current, shownQuery);
     for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.value === current));
   };
   for (const cls of ['', ...classes]) {
@@ -157,7 +170,16 @@ function filters(days, list, count) {
     }, `${cls ? classLabel(cls) : 'all'} · ${cls ? counts.get(cls) ?? 0 : days.length}`);
     chips.push(chip);
   }
-  bar.replaceChildren(...chips);
+  // Search by maker or name: typing narrows whatever the chips show; it is not kept in the URL.
+  const search = el('input', {
+    type: 'search', class: 'g-search', placeholder: 'Search maker or name',
+    'aria-label': 'Search cars by maker or name', autocomplete: 'off', spellcheck: 'false',
+  });
+  search.addEventListener('input', () => {
+    shownQuery = search.value.trim().toLowerCase();
+    show();
+  });
+  bar.replaceChildren(...chips, search);
   show();
   return bar;
 }
