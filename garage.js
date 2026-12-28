@@ -170,13 +170,20 @@ function filters(days, list, count) {
     }, `${cls ? classLabel(cls) : 'all'} · ${cls ? counts.get(cls) ?? 0 : days.length}`);
     chips.push(chip);
   }
-  // Search by maker or name: typing narrows whatever the chips show; it is not kept in the URL.
+  // Search by maker or name: typing narrows whatever the chips show; the text rides in `?q=`
+  // (dropped when empty) so a searched garage can be linked, like `?class=`.
   const search = el('input', {
     type: 'search', class: 'g-search', placeholder: 'Search maker or name',
     'aria-label': 'Search cars by maker or name', autocomplete: 'off', spellcheck: 'false',
   });
+  search.value = (new URLSearchParams(location.search).get('q') ?? '').trim().slice(0, 80);
+  shownQuery = search.value.toLowerCase();
   search.addEventListener('input', () => {
     shownQuery = search.value.trim().toLowerCase();
+    const url = new URL(location.href);
+    const q = search.value.trim();
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
     show();
   });
   bar.replaceChildren(...chips, search);

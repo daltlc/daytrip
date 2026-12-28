@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "name": "Shamrock",
+  "year": 1959,
+  "maker": "Shamrock",
+  "country": "Ireland",
+  "class": "vintage",
+  "hook": "This Irish convertible was meant to sell 10,000 a year in America, yet fixing a rear flat meant dropping the axle.",
+  "story": "Picture Ireland in 1959. It is not a country anyone thinks of for cars. Then an American named William Curtis arrived with a plan. He wanted a stylish four-seat convertible, made in Ireland and shipped across the Atlantic to American buyers. A Canadian former Formula 3 racer, Alvin \"Spike\" Rhiando, drew it. The result looked like a shrunken American cruiser, long and low, with a fibreglass body. Underneath sat humble British parts: a 1.5-litre Austin engine and a four-speed gearbox. Curtis talked big. He said he would build 10,000 a year. The first plan was a factory in Tralee, in County Kerry. That fell through, so he opened one in Castleblayney, County Monaghan, instead. Then the trouble started. The rear wheels sat so deep under the bodywork that a flat tyre meant dropping the axle. Fifty-three horsepower struggled to move it. American dealers lost interest. By early 1961 the dream was over. Only a handful were ever finished, and a few still survive on both sides of the ocean.",
+  "description": "The Shamrock was a two-door, four-seat convertible built in Castleblayney, County Monaghan, Ireland. American businessman William Curtis financed it, and Alvin \"Spike\" Rhiando, a Canadian former racing driver, designed it. It had a fibreglass body on a ladder-frame chassis with a 98-inch wheelbase, and Austin running gear, including a 1,489 cc B-Series engine. It was aimed squarely at the American market. Buyers never came, the project was finished by early 1961, and only a few cars were made.",
+  "stats": [
+    {
+      "label": "Engine",
+      "value": "1,489 cc BMC B-Series four"
+    },
+    {
+      "label": "Power",
+      "value": "53 hp"
+    },
+    {
+      "label": "Gearbox",
+      "value": "4-speed manual, rear-wheel drive"
+    },
+    {
+      "label": "Wheelbase",
+      "value": "98 in"
+    },
+    {
+      "label": "Body",
+      "value": "Fibreglass on a ladder frame"
+    },
+    {
+      "label": "Curtis's target",
+      "value": "10,000 cars a year"
+    },
+    {
+      "label": "Built",
+      "value": "Castleblayney, County Monaghan"
+    }
+  ],
+  "photos": [],
+  "photoQuery": "Shamrock car",
+  "wikiTitle": "Shamrock (car)",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "w": "#f2f2f2",
+      "c": "#e8dcc0",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "....aaaaaaaa....",
+      "...awwaaaawwa...",
+      "..aaaaaaaaaaaa..",
+      ".kaaaaaaaaaaaak.",
+      ".kaaaaaaaaaaaak.",
+      ".kaaaaaaaaaaaak.",
+      "...aaaaaaaaaa...",
+      "..abbbbbbbbbba..",
+      "..acccaaaaccca..",
+      "..acccaaaaccca..",
+      "..acccccccccca..",
+      "..acccccccccca..",
+      "..aaaaaaaaaaaa..",
+      "..acccccccccca..",
+      "..acccccccccca..",
+      "..aaaaaaaaaaaa..",
+      "..kaaaaaaaaaak..",
+      "..kaaaaaaaaaak..",
+      "..aaaaaaaaaaaa..",
+      "...aaaaaaaaaa...",
+      "..raaaaaaaaaar..",
+      "...aaaaaaaaaa...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "crate",
+    "scenery": "coast",
+    "accent": "#2e8b57",
+    "grip": 0.5,
+    "baseSpeed": 0.85,
+    "curve": 0.5,
+    "gears": 4
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shamrock_(car)",
+    "https://curbsideclassic.com/automotive-histories/automotive-history-1960-shamrock-the-pride-of-old-ireland",
+    "https://www.theautopian.com/happy-st-patricks-day-heres-the-lucky-shamrock-the-first-car-ireland-built/",
+    "https://www.completecar.ie/features/post/5300/Shamrock-to-take-centre-stage"
+  ]
+}

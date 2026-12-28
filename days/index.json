@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-28", "name": "Shamrock", "year": 1959, "maker": "Shamrock", "class": "vintage", "accent": "#2e8b57" },
   { "date": "2026-12-27", "name": "RB12", "year": 2016, "maker": "Red Bull", "class": "f1", "accent": "#d8203c" },
   { "date": "2026-12-25", "name": "Concept Car (Mk I)", "year": 1998, "maker": "aXcess Australia", "class": "concept", "accent": "#2a8a8f" },
   { "date": "2026-12-24", "name": "Special (CLK 5)", "year": 1936, "maker": "Allard", "class": "offroad", "accent": "#5b7fa6" },
