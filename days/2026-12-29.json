@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-29",
+  "name": "GR Yaris",
+  "year": 2020,
+  "maker": "Toyota",
+  "country": "Japan",
+  "class": "jdm",
+  "hook": "Toyota designed this little hatch so a new rally car could be legal, and then that rally car was cancelled.",
+  "story": "Here is the odd part of this car's life. It was made to give birth to a racer that never arrived. Rally rules say a top car has to grow from something you can buy. So Toyota drew a road car around the stage car it wanted next. Tommi Mäkinen's team, Toyota's rally partner, had a wish list. Three doors, not five. A roof that drops low at the back, so the rear wing works better. Toyota said yes to all of it. Then came the catch. Toyota said it had to commit to 25,000 cars in a single year. That worried the company enough to add a cheaper Japan-only version with the ordinary hybrid engine, just in case. Then the pandemic hit. In 2020 the new rally car was shelved, and the team kept racing its older Yaris. The road car was left without a job. Drivers did not care. They queued for it anyway.",
+  "description": "The GR Yaris is a three-door, all-wheel-drive hot hatch from Toyota Gazoo Racing, shown in January 2020. It shares a name with the everyday Yaris but little else. It has its own lower roofline, a forged carbon roof panel and a 1.6-litre turbocharged three-cylinder engine. Power goes to all four wheels through Toyota's GR-Four system and a six-speed manual. Toyota built it on a dedicated line at its Motomachi plant as the road-going base for a planned World Rally Championship car.",
+  "stats": [
+    {
+      "label": "Engine",
+      "value": "1,618 cc turbo three-cylinder"
+    },
+    {
+      "label": "Power",
+      "value": "261 PS @ 6,500 rpm"
+    },
+    {
+      "label": "Torque",
+      "value": "360 Nm"
+    },
+    {
+      "label": "Weight",
+      "value": "1,280 kg"
+    },
+    {
+      "label": "Drivetrain",
+      "value": "GR-Four all-wheel drive, 6-speed manual"
+    },
+    {
+      "label": "Toyota's target",
+      "value": "25,000 cars in one year"
+    },
+    {
+      "label": "Built",
+      "value": "Motomachi plant, Toyota City"
+    }
+  ],
+  "photos": [],
+  "photoQuery": "Toyota GR Yaris",
+  "wikiTitle": "Toyota GR Yaris",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "w": "#f2f2f2",
+      "g": "#3a3d44",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "................",
+      "....wwwwwwww....",
+      "....wwwwwwww....",
+      ".kkwwwwwwwwwwkk.",
+      ".kkwwaaaaaawwkk.",
+      ".kkwwwwwwwwwwkk.",
+      "...wwwwwwwwww...",
+      "..wwbbbbbbbbww..",
+      "..wbbbbbbbbbbw..",
+      "..wwggggggggww..",
+      "..wwggggggggww..",
+      "..wwggggggggww..",
+      "..wwggggggggww..",
+      "..wwbbbbbbbbww..",
+      "..wwwwwwwwwwww..",
+      ".kkwwwwwwwwwwkk.",
+      ".kkwwwwwwwwwwkk.",
+      ".kkwwwwwwwwwwkk.",
+      "..wwwwwwwwwwww..",
+      "..wwaaaaaaaaww..",
+      "..rrwwwwwwwwrr..",
+      "...wwwwwwwwww...",
+      "....gggggggg....",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "rock",
+    "scenery": "forest",
+    "accent": "#c8102e",
+    "grip": 0.4,
+    "baseSpeed": 1.05,
+    "curve": 0.7,
+    "gears": 6
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Toyota_GR_Yaris",
+    "https://global.toyota/en/newsroom/toyota/30976389.html",
+    "https://www.evo.co.uk/toyota/20238/toyota-confirms-wrc-yaris-homologation-special",
+    "https://www.pressreader.com/new-zealand/weekend-herald/20210130/282501481303698"
+  ]
+}

@@ -187,6 +187,7 @@ function yearsIn(s) {
 }
 /**
  * Whether `query` has a word, beyond the maker's own words, that also appears in `name` (both after `plain()`).
+ * The caller skips it when `name` equals `maker` (the 1959 Shamrock), since then no model word exists to add.
  * @param {string} query @param {string} maker @param {string} name
  */
 function modelWord(query, maker, name) {
@@ -289,7 +290,7 @@ function checkDay(f, d, newest = false) {
   if (newest && typeof d.name === 'string' && typeof d.maker === 'string' && d.maker.trim() && d.name.trim().toLowerCase().startsWith(`${d.maker.trim().toLowerCase()} `)) warn(f, `name "${d.name}" starts with the maker (${d.maker}); the page shows the maker under the name, so drop it (a hyphenated designation like "GAZ-64" is fine)`);
   if (newest && typeof d.name === 'string' && d.name.trim().length > NAME_AIM) warn(f, `name "${d.name}" is ${d.name.trim().length} characters; the heading wraps on a phone past about ${NAME_AIM}, so move the detail into the story or a stat`);
   if (newest && typeof d.photoQuery === 'string' && d.photoQuery.trim() && d.photoQuery.trim().split(/\s+/).length < 2) warn(f, `photoQuery "${d.photoQuery.trim()}" is one word; Commons then matches far too broadly, so use "<maker> <model>"`);
-  if (newest && typeof d.photoQuery === 'string' && typeof d.name === 'string' && typeof d.maker === 'string' && !modelWord(d.photoQuery, d.maker, d.name)) warn(f, `photoQuery "${d.photoQuery}" has no word beyond the maker that is also in the name ("${d.name}"); Commons matches the model words, so name the model as the heading does`);
+  if (newest && typeof d.photoQuery === 'string' && typeof d.name === 'string' && typeof d.maker === 'string' && plain(d.name) !== plain(d.maker) && !modelWord(d.photoQuery, d.maker, d.name)) warn(f, `photoQuery "${d.photoQuery}" has no word beyond the maker that is also in the name ("${d.name}"); Commons matches the model words, so name the model as the heading does`);
   if (newest && typeof d.photoQuery === 'string' && /^(19|20)\d\d\b/.test(d.photoQuery.trim())) warn(f, `photoQuery "${d.photoQuery}" starts with a year; Commons file titles rarely carry one, so leave it out ("<maker> <model>")`);
 
   if (d.sprite) {
