@@ -1,97 +1,92 @@
 {
-  "date": "2026-12-29",
-  "name": "GR Yaris",
-  "year": 2020,
-  "maker": "Toyota",
-  "country": "Japan",
-  "class": "jdm",
-  "hook": "Toyota designed this little hatch so a new rally car could be legal, and then that rally car was cancelled.",
-  "story": "Here is the odd part of this car's life. It was made to give birth to a racer that never arrived. Rally rules say a top car has to grow from something you can buy. So Toyota drew a road car around the stage car it wanted next. Tommi Mäkinen's team, Toyota's rally partner, had a wish list. Three doors, not five. A roof that drops low at the back, so the rear wing works better. Toyota said yes to all of it. Then came the catch. Toyota said it had to commit to 25,000 cars in a single year. That worried the company enough to add a cheaper Japan-only version with the ordinary hybrid engine, just in case. Then the pandemic hit. In 2020 the new rally car was shelved, and the team kept racing its older Yaris. The road car was left without a job. Drivers did not care. They queued for it anyway.",
-  "description": "The GR Yaris is a three-door, all-wheel-drive hot hatch from Toyota Gazoo Racing, shown in January 2020. It shares a name with the everyday Yaris but little else. It has its own lower roofline, a forged carbon roof panel and a 1.6-litre turbocharged three-cylinder engine. Power goes to all four wheels through Toyota's GR-Four system and a six-speed manual. Toyota built it on a dedicated line at its Motomachi plant as the road-going base for a planned World Rally Championship car.",
+  "date": "2026-12-30",
+  "name": "155 V6 TI (DTM)",
+  "year": 1993,
+  "maker": "Alfa Romeo",
+  "country": "Italy",
+  "class": "touring",
+  "hook": "The man who made Lancia's wildest rally cars turned a family Alfa into the car that beat Mercedes in Germany.",
+  "story": "Picture a quiet engineer from Turin. Sergio Limone joined Abarth in 1972 and spent two decades on rally cars for Fiat and Lancia. He ran the Lancia 037 project. He worked on the fearsome Delta S4. Then Lancia's rally people were moved across to Alfa Corse, and Limone's job changed. Now he had to make an Alfa saloon win at touring car racing. In 1993 the target was Germany's own series, the DTM. Its rules allowed wild machines under a family-car shape. So, under team boss Giorgio Pianta, almost nothing of the road car was kept. The 2.5-litre V6 stayed, but it now sat lengthways and powered every wheel. The body became carbon fibre. The engine revved to nearly twelve thousand. The car was ready for the first round, at Zolder in Belgium. Nicola Larini put it on pole and won both races. By the end of the year, the Alfas had won twelve of twenty races. Larini was champion, and Mercedes went home beaten.",
+  "description": "The 155 V6 TI is the racing version of Alfa Romeo's 155 saloon, built by the factory team Alfa Corse for the 1993 German touring car championship, the DTM. The class allowed heavily modified cars, and little of the road car survived. Its 2.5-litre V6 was turned lengthways to drive all four wheels, and the body was made of carbon fibre. Nicola Larini won the 1993 title in it. The 155 went on to a record 38 DTM wins.",
   "stats": [
     {
       "label": "Engine",
-      "value": "1,618 cc turbo three-cylinder"
+      "value": "2,498 cc V6, four valves per cylinder"
     },
     {
       "label": "Power",
-      "value": "261 PS @ 6,500 rpm"
-    },
-    {
-      "label": "Torque",
-      "value": "360 Nm"
-    },
-    {
-      "label": "Weight",
-      "value": "1,280 kg"
+      "value": "420 hp @ 11,800 rpm"
     },
     {
       "label": "Drivetrain",
-      "value": "GR-Four all-wheel drive, 6-speed manual"
+      "value": "Four-wheel drive, engine mounted lengthways"
     },
     {
-      "label": "Toyota's target",
-      "value": "25,000 cars in one year"
+      "label": "Body",
+      "value": "Carbon fibre"
     },
     {
-      "label": "Built",
-      "value": "Motomachi plant, Toyota City"
+      "label": "Top speed",
+      "value": "260–300 km/h, depending on gearing"
+    },
+    {
+      "label": "1993 DTM",
+      "value": "12 wins in 20 races"
     }
   ],
   "photos": [],
-  "photoQuery": "Toyota GR Yaris",
-  "wikiTitle": "Toyota GR Yaris",
+  "photoQuery": "Alfa Romeo 155 V6 TI",
   "sprite": {
     "w": 16,
     "h": 24,
     "palette": {
+      "c": "#c8141e",
       "a": "ACCENT",
       "w": "#f2f2f2",
-      "g": "#3a3d44",
       "k": "#111318",
       "b": "#8fd3ff",
-      "r": "#ff3b3b"
+      "t": "#ff5a3b",
+      "g": "#3a3d44"
     },
     "rows": [
       "................",
-      "....wwwwwwww....",
-      "....wwwwwwww....",
-      ".kkwwwwwwwwwwkk.",
-      ".kkwwaaaaaawwkk.",
-      ".kkwwwwwwwwwwkk.",
-      "...wwwwwwwwww...",
-      "..wwbbbbbbbbww..",
-      "..wbbbbbbbbbbw..",
-      "..wwggggggggww..",
-      "..wwggggggggww..",
-      "..wwggggggggww..",
-      "..wwggggggggww..",
-      "..wwbbbbbbbbww..",
-      "..wwwwwwwwwwww..",
-      ".kkwwwwwwwwwwkk.",
-      ".kkwwwwwwwwwwkk.",
-      ".kkwwwwwwwwwwkk.",
-      "..wwwwwwwwwwww..",
-      "..wwaaaaaaaaww..",
-      "..rrwwwwwwwwrr..",
-      "...wwwwwwwwww...",
-      "....gggggggg....",
+      "....cccccccc....",
+      "...cccccccccc...",
+      ".kkcccccccccckk.",
+      ".kkcccawwaccckk.",
+      ".kkcccawwaccckk.",
+      "..ccccawwacccc..",
+      "..ccbbbbbbbbcc..",
+      "..cbbbbbbbbbbc..",
+      "..ccccawwacccc..",
+      "..ccccawwacccc..",
+      "..ccccawwacccc..",
+      "..ccccawwacccc..",
+      "..ccbbbbbbbbcc..",
+      "..cccccccccccc..",
+      ".kkcccccccccckk.",
+      ".kkcccccccccckk.",
+      ".kkcccccccccckk.",
+      "..cccccccccccc..",
+      "..ttcccccccctt..",
+      "..cccccccccccc..",
+      ".gggggggggggggg.",
+      "................",
       "................"
     ]
   },
   "game": {
-    "obstacle": "rock",
-    "scenery": "forest",
-    "accent": "#c8102e",
-    "grip": 0.4,
-    "baseSpeed": 1.05,
-    "curve": 0.7,
-    "gears": 6
+    "obstacle": "tire",
+    "scenery": "track",
+    "accent": "#2a9d4a",
+    "grip": 0.7,
+    "baseSpeed": 1.15,
+    "curve": 0.6
   },
   "sources": [
-    "https://en.wikipedia.org/wiki/Toyota_GR_Yaris",
-    "https://global.toyota/en/newsroom/toyota/30976389.html",
-    "https://www.evo.co.uk/toyota/20238/toyota-confirms-wrc-yaris-homologation-special",
-    "https://www.pressreader.com/new-zealand/weekend-herald/20210130/282501481303698"
+    "https://en.wikipedia.org/wiki/Sergio_Limone",
+    "https://www.stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-155v6",
+    "https://www.speedholics.com/post/sergio-limone-and-the-alfa-corse-saga",
+    "https://en.wikipedia.org/wiki/Nicola_Larini"
   ]
 }

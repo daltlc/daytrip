@@ -65,6 +65,9 @@ const LABEL_AIM = 18;
 /** Newest-day stat `value` longer than this (trimmed) warns: it wraps to three lines on a phone. */
 const VALUE_AIM = 48;
 
+/** A bracketed hedge in a stat value ("240 km/h (estimated)", "(est.)", "(approx.)"); the hedge belongs in the value's own words. */
+const HEDGE_PAREN = /\(\s*(?:estimated?|est\.?|approx(?:\.|imately)?|circa|ca\.)\s*\)/i;
+
 /** Newest and previous `accent` closer than this (straight-line RGB distance, 0–441) warns. */
 const ACCENT_NEAR = 48;
 
@@ -231,6 +234,8 @@ function checkDay(f, d, newest = false) {
     d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && typeof s.value === 'string' && MEASURED_LABEL.test(s.label) && unitless(s.value)) warn(f, `stats[${i}] "${s.label}" is "${s.value}" with no unit; docs/SCHEMA.md asks values to carry units ("620 kg", "700 hp")`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && /[()]/.test(s.label)) warn(f, `stats[${i}].label "${s.label}" has parentheses; move the qualifier into "tag"`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.label === 'string' && s.label.trim().length > LABEL_AIM) warn(f, `stats[${i}].label "${s.label.trim()}" is ${s.label.trim().length} characters; past about ${LABEL_AIM} it squeezes the value column on a phone, so shorten it and move the detail into the value`); });
+    // One way to mark an estimate: say it in the value ("about 240 km/h", "an estimated 240 km/h"), not a bracket after it.
+    if (newest) d.stats.forEach((s, i) => { if (s && typeof s.value === 'string' && HEDGE_PAREN.test(s.value)) warn(f, `stats[${i}].value "${s.value.trim()}" hedges in brackets; say it in the value instead ("about 240 km/h", "an estimated 240 km/h") so every estimate reads the same way`); });
     if (newest) d.stats.forEach((s, i) => { if (s && typeof s.value === 'string' && s.value.trim().length > VALUE_AIM) warn(f, `stats[${i}].value "${s.value.trim()}" is ${s.value.trim().length} characters; past about ${VALUE_AIM} it wraps to three lines on a phone, so trim it or split it with a tag`); });
     if (newest) {
       /** @type {Map<string, number>} */
