@@ -81,6 +81,23 @@ function rgbDistance(a, b) {
   return Math.sqrt(sum);
 }
 
+/** Three newest accents whose hues all sit within this many degrees of each other warn (one hue family, e.g. three reds). */
+const HUE_FAMILY = 30;
+/** Accents with less saturation than this (HSL, 0–1) are greys and belong to no hue family. */
+const HUE_MIN_SAT = 0.25;
+
+/**
+ * Hue in degrees (0–360) of a `#rrggbb` colour, or null for a near-grey.
+ * @param {string} hex
+ */
+function hueOf(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min, l = (max + min) / 2;
+  if (d === 0 || d / (1 - Math.abs(2 * l - 1)) < HUE_MIN_SAT) return null;
+  const h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return (h * 60 + 360) % 360;
+}
+
 /**
  * The first run of `n` consecutive words (after `plain()`) that appears in both texts, or ''.
  * @param {string} a @param {string} b @param {number} n
@@ -425,6 +442,14 @@ if (index) {
     if (cur && prev && typeof cur.accent === 'string' && typeof prev.accent === 'string' && HEX_COLOR.test(cur.accent) && HEX_COLOR.test(prev.accent)) {
       const gap = rgbDistance(cur.accent, prev.accent);
       if (gap < ACCENT_NEAR) warn('days/index.json', `entry ${cur.date}: accent ${cur.accent} is close to the previous day's ${prev.accent} (distance ${Math.round(gap)}, aim for ${ACCENT_NEAR}+); pick a colour that sets the day apart`);
+    }
+    // Three newest accents in one hue family (red, red, red) make the garage a stripe of one colour; newest three only.
+    const three = entries.slice(0, 3).map((e) => (typeof e.accent === 'string' && HEX_COLOR.test(e.accent) ? hueOf(e.accent) : null));
+    if (three.length === 3 && three.every((h) => h !== null)) {
+      const hs = /** @type {number[]} */ (three);
+      const apart = (/** @type {number} */ x, /** @type {number} */ y) => Math.min(Math.abs(x - y), 360 - Math.abs(x - y));
+      const spread = Math.max(apart(hs[0], hs[1]), apart(hs[0], hs[2]), apart(hs[1], hs[2]));
+      if (spread <= HUE_FAMILY) warn('days/index.json', `entry ${cur.date}: accents ${entries.slice(0, 3).map((e) => e.accent).join(', ')} are three days in one hue family (hues within ${Math.round(spread)}°, aim for more than ${HUE_FAMILY}°); pick a colour from another family`);
     }
     // Back-to-back days with the same obstacle and scenery play alike; newest only.
     if (cur && prev && cur.date && prev.date && existsSync(path.join(daysDir, `${cur.date}.json`)) && existsSync(path.join(daysDir, `${prev.date}.json`))) {

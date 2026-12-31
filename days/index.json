@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-31", "name": "High Speed / Le Mans Replica", "year": 1949, "maker": "Frazer Nash", "class": "lemans", "accent": "#d9a441" },
   { "date": "2026-12-30", "name": "155 V6 TI (DTM)", "year": 1993, "maker": "Alfa Romeo", "class": "touring", "accent": "#2a9d4a" },
   { "date": "2026-12-29", "name": "GR Yaris", "year": 2020, "maker": "Toyota", "class": "jdm", "accent": "#c8102e" },
   { "date": "2026-12-28", "name": "Shamrock", "year": 1959, "maker": "Shamrock", "class": "vintage", "accent": "#2e8b57" },

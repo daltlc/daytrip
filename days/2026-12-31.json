@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-31",
+  "name": "High Speed / Le Mans Replica",
+  "year": 1949,
+  "maker": "Frazer Nash",
+  "country": "United Kingdom",
+  "class": "lemans",
+  "hook": "Its owner had never driven a motor race before, and his third place at Le Mans gave the whole model a new name.",
+  "story": "Meet Norman Culpan. He had raced motorcycles, not cars. Then he bought one of the very first Frazer Nash High Speed two-seaters. It was a slim open car with cycle wings and a two-litre Bristol six. In June 1949, Le Mans ran again for the first time since the war. Culpan entered his car. It was his first real motor race, and it lasted twenty-four hours. His co-driver was Harold Aldington, who ran Frazer Nash. The two men took turns, twenty-five laps at a time, through the night. Bigger, faster cars broke around them. The little Frazer Nash just kept going. When the flag fell, only a Ferrari and a Delage were ahead. Third overall, on a privateer's debut. Frazer Nash knew a good story when it saw one. From late that year, every High Speed it sold carried a new name. They called it the Le Mans Replica.",
+  "description": "The Frazer Nash High Speed was a lightweight open two-seater built in small numbers in Isleworth, England, from 1948. It used a tubular chassis and a 1,971 cc Bristol straight-six, descended from BMW's prewar 328 engine. Chassis 421/100/008, entered privately by Norman Culpan, finished third overall at Le Mans in 1949 with Harold Aldington. Frazer Nash then renamed the model the Le Mans Replica. It became one of Britain's most successful small sports-racing cars of the early 1950s.",
+  "stats": [
+    { "label": "Engine", "value": "1,971 cc Bristol straight-six" },
+    { "label": "Power", "value": "110–140 hp, depending on tune" },
+    { "label": "Weight", "value": "640–680 kg" },
+    { "label": "Layout", "value": "Front engine, rear-wheel drive" },
+    { "label": "Le Mans 1949", "value": "3rd overall, 11 laps behind the winner" }
+  ],
+  "photos": [],
+  "photoQuery": "Frazer Nash Le Mans Replica",
+  "wikiTitle": "Frazer Nash Le Mans Replica",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "c": "#1e5a3c",
+      "a": "ACCENT",
+      "w": "#f2f2f2",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "......aaaa......",
+      ".....cccccc.....",
+      "....cccccccc....",
+      ".cc.cccccccc.cc.",
+      ".kk.cccccccc.kk.",
+      ".kk.cccwwccc.kk.",
+      ".kk.ccwkkwcc.kk.",
+      "....cccwwccc....",
+      "....cccccccc....",
+      "...ccbbccbbcc...",
+      "...cckkcckkcc...",
+      "...cckkcckkcc...",
+      "...cccccccccc...",
+      "...cccccccccc...",
+      ".cc.cccccccc.cc.",
+      ".kk.cccccccc.kk.",
+      ".kk.ccaaaacc.kk.",
+      ".kk.cccccccc.kk.",
+      "....cccccccc....",
+      "....rccccccr....",
+      ".....kkkkkk.....",
+      "......kkkk......",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "cone",
+    "scenery": "forest",
+    "accent": "#d9a441",
+    "grip": 0.45,
+    "baseSpeed": 0.85,
+    "curve": 0.8
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Frazer_Nash_Le_Mans_Replica",
+    "https://www.frazernasharchives.co.uk/index.php?idPage=36",
+    "https://www.motorsportmagazine.com/archive/article/february2027/139/frazer-nash-421-100-008-the-le-mans-car-that-gave-a-name-to-a-model/",
+    "https://www.racingsportscars.com/driver/archive/Norman-Culpan-GB.html?cat=7"
+  ]
+}
