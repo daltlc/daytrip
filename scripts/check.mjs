@@ -354,6 +354,13 @@ function checkDay(f, d, newest = false) {
           const stray = sp.rows.flatMap((r, i) => (typeof r === 'string' && r.includes('r') && (i < TAIL_ROWS[0] || i > TAIL_ROWS[1]) ? [i] : []));
           if (stray.length) warn(f, `sprite draws "r" tail-light pixels in row${stray.length > 1 ? 's' : ''} ${stray.join(', ')}; docs/SPRITES.md puts the tail lights in rows ${TAIL_ROWS[0]}–${TAIL_ROWS[1]}, so move them or give other red details their own key`);
         }
+        // A sprite that never draws the accent leaves the car card and the page colour unrelated; a palette hex equal to game.accent counts.
+        if (sp.palette && typeof sp.palette === 'object') {
+          const drawn = sp.rows.filter((r) => typeof r === 'string').join('');
+          const acc = typeof d.game?.accent === 'string' ? d.game.accent.toLowerCase() : '';
+          const tied = Object.entries(sp.palette).some(([k, v]) => drawn.includes(k) && typeof v === 'string' && (v === 'ACCENT' || v === 'ACCENT_LIGHT' || (acc && v.toLowerCase() === acc)));
+          if (!tied) warn(f, 'sprite never draws ACCENT or ACCENT_LIGHT (or game.accent itself); the car card glows in the accent, so put it on a stripe, the nose or a wing to tie the car to the page colour');
+        }
         // A dark ACCENT body next to near-black `k` wheels hides them on the road; ACCENT_LIGHT is lighter, so only ACCENT is checked.
         const wheel = sp.palette?.k, accent = d.game?.accent;
         if (typeof wheel === 'string' && HEX_COLOR.test(wheel) && typeof accent === 'string' && HEX_COLOR.test(accent) && Object.values(sp.palette).includes('ACCENT')) {

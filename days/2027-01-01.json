@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-01",
+  "name": "Bluebird 1300SS (P411)",
+  "year": 1966,
+  "maker": "Datsun",
+  "country": "Japan",
+  "class": "rally",
+  "hook": "Nine in ten cars failed to finish the 1966 Safari Rally, and this little Datsun won its class anyway.",
+  "story": "In 1966, Nissan went back to Kenya for the fourth year running. The man in charge was Gozo Kasahara, manager of Nissan's test department. No Japanese car had ever won even its class on the East African Safari. That year, the rain made a brutal event worse. Car after car dropped out. Only nine made it to the finish at all. Two of them were Datsun Bluebirds. Car number six, driven by John Greenly and John Dunk, came home fifth overall. It won the 1300 cc class. That was a first for Japan. Nissan flew the car straight back to Tokyo. It went on show in the Ginza, so people could see the mud-road hero up close. Kasahara wrote the team's adventure down in a book, 5,000 Kilometers to Glory. In 1969 it became a film of the same name, starring Yujiro Ishihara. And a year later, a Bluebird won the whole Safari.",
+  "description": "The Bluebird 1300SS (P411) was the sporty version of Nissan's second-generation Bluebird, a compact saloon whose body was based on a Pininfarina draft. It used a 1,299 cc J-series four-cylinder engine, and the rally car ran twin SU carburettors. Nissan entered works Bluebirds in the East African Safari Rally from 1963. In 1966, car No. 6 won the 1300 cc class, the first class win on the event for a Japanese car. Nissan's heritage collection still keeps it.",
+  "stats": [
+    { "label": "Engine", "value": "1,299 cc J-series four, twin SU carburettors" },
+    { "label": "Power", "value": "80 PS @ 6,400 rpm", "tag": "rally" },
+    { "label": "Power", "value": "72 PS @ 6,000 rpm", "tag": "road" },
+    { "label": "Wheelbase", "value": "2,380 mm" },
+    { "label": "Tyres", "value": "Dunlop SP44, 5.60-13" },
+    { "label": "Safari 1966", "value": "5th overall, 1300 cc class win" }
+  ],
+  "photos": [],
+  "photoQuery": "Datsun Bluebird 1300SS",
+  "sprite": {
+    "w": 16,
+    "h": 24,
+    "palette": {
+      "a": "ACCENT",
+      "w": "#f2f2f2",
+      "y": "#fff2a8",
+      "k": "#111318",
+      "b": "#8fd3ff",
+      "r": "#ff3b3b"
+    },
+    "rows": [
+      "................",
+      "...y.yaaaay.y...",
+      "...aaaaaaaaaa...",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..aabbbbbbbbaa..",
+      "..abbbbbbbbbba..",
+      "..aaaaaaaaaaaa..",
+      "..aaaaawwaaaaa..",
+      "..aaaawkkwaaaa..",
+      "..aaaawkkwaaaa..",
+      "..aaaaawwaaaaa..",
+      "..aabbbbbbbbaa..",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      ".kkaaaaaaaaaakk.",
+      "..aaaaaaaaaaaa..",
+      "..raaaaaaaaaar..",
+      "..aaaaaaaaaaaa..",
+      "...kk......kk...",
+      "................",
+      "................"
+    ]
+  },
+  "game": {
+    "obstacle": "puddle",
+    "scenery": "forest",
+    "accent": "#c0392b",
+    "weather": "rain",
+    "grip": 0.3,
+    "baseSpeed": 0.9,
+    "curve": 0.7
+  },
+  "sources": [
+    "https://www.nissan-global.com/EN/HERITAGE/datsun_bluebird_1300ss_red.html",
+    "https://www.nissan-global.com/EN/HERITAGE/short_story/en_p29-01.html",
+    "https://ewrc-results.com/final/15246-east-african-safari-rally-1966/",
+    "https://japanesenostalgiccar.com/jnc-theater-5000km-to-glory/"
+  ]
+}
