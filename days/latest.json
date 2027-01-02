@@ -1,74 +1,90 @@
 {
-  "date": "2027-01-01",
-  "name": "Bluebird 1300SS (P411)",
-  "year": 1966,
-  "maker": "Datsun",
-  "country": "Japan",
-  "class": "rally",
-  "hook": "Nine in ten cars failed to finish the 1966 Safari Rally, and this little Datsun won its class anyway.",
-  "story": "In 1966, Nissan went back to Kenya for the fourth year running. The man in charge was Gozo Kasahara, manager of Nissan's test department. No Japanese car had ever won even its class on the East African Safari. That year, the rain made a brutal event worse. Car after car dropped out. Only nine made it to the finish at all. Two of them were Datsun Bluebirds. Car number six, driven by John Greenly and John Dunk, came home fifth overall. It won the 1300 cc class. That was a first for Japan. Nissan flew the car straight back to Tokyo. It went on show in the Ginza, so people could see the mud-road hero up close. Kasahara wrote the team's adventure down in a book, 5,000 Kilometers to Glory. In 1969 it became a film of the same name, starring Yujiro Ishihara. And a year later, a Bluebird won the whole Safari.",
-  "description": "The Bluebird 1300SS (P411) was the sporty version of Nissan's second-generation Bluebird, a compact saloon whose body was based on a Pininfarina draft. It used a 1,299 cc J-series four-cylinder engine, and the rally car ran twin SU carburettors. Nissan entered works Bluebirds in the East African Safari Rally from 1963. In 1966, car No. 6 won the 1300 cc class, the first class win on the event for a Japanese car. Nissan's heritage collection still keeps it.",
+  "date": "2027-01-02",
+  "name": "Sunraycer",
+  "year": 1987,
+  "maker": "GM",
+  "country": "United States",
+  "class": "concept",
+  "hook": "In 1987 a car crossed Australia on sunshine alone, averaging 67 km/h on about as much power as a hair dryer.",
+  "story": "In November 1987, a handful of strange machines lined up in Darwin. Their goal was Adelaide, about 3,000 kilometres south, right across Australia. Their only fuel was sunlight. The race was the idea of Hans Tholstrup, an adventurer who had already crossed the country in a solar car of his own. General Motors arrived with a secret weapon. It had teamed up with Paul MacCready's AeroVironment, famous for human-powered aircraft, and with Hughes, a maker of satellites. Together they built Sunraycer. It was a low teardrop, skinned in space-grade solar cells. Its motor weighed about five kilograms. You could lift it with one hand. At noon the whole roof made roughly the power of a hair dryer. Still, Sunraycer averaged 67 km/h down the Stuart Highway. Its driving time came to under 45 hours. Ford Australia's car, in second place, needed nearly 23 hours more. Nobody had seen a solar car do anything like it.",
+  "description": "Sunraycer was a one-off solar-electric racer built in 1987 by General Motors (GM) with AeroVironment and Hughes Aircraft. An aluminium tube spaceframe carried a teardrop body of honeycomb sandwich panels, covered in silicon and gallium arsenide solar cells. A GM permanent-magnet motor drove it, with silver-zinc batteries as a buffer. It won the first World Solar Challenge, from Darwin to Adelaide, by a wide margin. The car now belongs to the Smithsonian's National Museum of American History.",
   "stats": [
-    { "label": "Engine", "value": "1,299 cc J-series four, twin SU carburettors" },
-    { "label": "Power", "value": "80 PS @ 6,400 rpm", "tag": "rally" },
-    { "label": "Power", "value": "72 PS @ 6,000 rpm", "tag": "road" },
-    { "label": "Wheelbase", "value": "2,380 mm" },
-    { "label": "Tyres", "value": "Dunlop SP44, 5.60-13" },
-    { "label": "Safari 1966", "value": "5th overall, 1300 cc class win" }
+    {
+      "label": "Solar array",
+      "value": "about 1,500 W at noon"
+    },
+    {
+      "label": "Motor",
+      "value": "7 kW peak, 5 kg permanent magnet"
+    },
+    {
+      "label": "Batteries",
+      "value": "68 silver-zinc cells, 102 V"
+    },
+    {
+      "label": "Race time",
+      "value": "44 h 54 min, Darwin to Adelaide"
+    },
+    {
+      "label": "Average speed",
+      "value": "66.9 km/h (41.6 mph)"
+    }
   ],
   "photos": [],
-  "photoQuery": "Datsun Bluebird 1300SS",
+  "photoQuery": "GM Sunraycer",
+  "wikiTitle": "Sunraycer",
   "sprite": {
     "w": 16,
     "h": 24,
     "palette": {
       "a": "ACCENT",
+      "l": "ACCENT_LIGHT",
       "w": "#f2f2f2",
-      "y": "#fff2a8",
-      "k": "#111318",
       "b": "#8fd3ff",
-      "r": "#ff3b3b"
+      "r": "#ff3b3b",
+      "k": "#111318"
     },
     "rows": [
-      "................",
-      "...y.yaaaay.y...",
-      "...aaaaaaaaaa...",
-      ".kkaaaaaaaaaakk.",
-      ".kkaaaaaaaaaakk.",
-      ".kkaaaaaaaaaakk.",
-      "..aaaaaaaaaaaa..",
-      "..aabbbbbbbbaa..",
-      "..abbbbbbbbbba..",
-      "..aaaaaaaaaaaa..",
-      "..aaaaawwaaaaa..",
-      "..aaaawkkwaaaa..",
-      "..aaaawkkwaaaa..",
-      "..aaaaawwaaaaa..",
-      "..aabbbbbbbbaa..",
-      ".kkaaaaaaaaaakk.",
-      ".kkaaaaaaaaaakk.",
-      ".kkaaaaaaaaaakk.",
-      "..aaaaaaaaaaaa..",
-      "..raaaaaaaaaar..",
-      "..aaaaaaaaaaaa..",
-      "...kk......kk...",
+      "......wwww......",
+      "....wwaaaaww....",
+      "...waaaaaaaaw...",
+      "..walaallaalaw..",
+      ".kwaaaaaaaaaawk.",
+      ".kwaalabbalaawk.",
+      ".kwaaabbbbaaawk.",
+      "..waaabbbbaaaw..",
+      "..waalabbalaaw..",
+      "..waaaaaaaaaaw..",
+      "..waalaaaalaaw..",
+      "..waaaaaaaaaaw..",
+      "..waalaaaalaaw..",
+      "..waaaaaaaaaaw..",
+      "..waalaaaalaaw..",
+      ".kwaaaaaaaaaawk.",
+      ".kwaalaaaalaawk.",
+      ".kwaaaaaaaaaawk.",
+      "...waalaalaaw...",
+      "....waaaaaaw....",
+      "....rwaaaawr....",
+      ".....wwwwww.....",
       "................",
       "................"
     ]
   },
   "game": {
-    "obstacle": "puddle",
-    "scenery": "forest",
-    "accent": "#c0392b",
-    "weather": "rain",
-    "grip": 0.3,
-    "baseSpeed": 0.9,
-    "curve": 0.7
+    "obstacle": "rock",
+    "scenery": "desert",
+    "accent": "#2f5fa8",
+    "laneCount": 3,
+    "grip": 0.6,
+    "baseSpeed": 0.8,
+    "curve": 0.2,
+    "gears": 0
   },
   "sources": [
-    "https://www.nissan-global.com/EN/HERITAGE/datsun_bluebird_1300ss_red.html",
-    "https://www.nissan-global.com/EN/HERITAGE/short_story/en_p29-01.html",
-    "https://ewrc-results.com/final/15246-east-african-safari-rally-1966/",
-    "https://japanesenostalgiccar.com/jnc-theater-5000km-to-glory/"
+    "https://en.wikipedia.org/wiki/Sunraycer",
+    "https://en.wikipedia.org/wiki/World_Solar_Challenge_1987",
+    "https://ntrs.nasa.gov/api/citations/20020086721/downloads/20020086721.pdf",
+    "https://calteches.library.caltech.edu/3574/1/MacCready.pdf"
   ]
 }

@@ -39,17 +39,20 @@ const CLASS_REGIONS = { jdm: ['Japan'], muscle: ['United States', 'Australia', '
 // this angle names its own region: it only pairs with UNEXPECTED, and never with a class tied to
 // a place (a JDM car from a country not known for cars contradicts itself)
 const NOT_KNOWN_FOR_CARS = 'a car built in a country not known for building cars';
+const HOMOLOGATION = 'a homologation special built only to make a race car legal';
 // hints that cannot meet an early decade, keyed by region or angle: the index into DECADES of the
 // first decade each can be drawn for; a hint not listed is always fine. Korea built no cars before
 // the 1955 Sibal, and before the 1950s almost every car came from a handful of car-making
 // countries, so the "not known for cars" angle had to be relaxed every time it met an early decade
-// (1940s exotic, 2026-11-12). One table for regions and angles alike, read through `fromDecade`.
+// (1940s exotic, 2026-11-12). Homologation rules for production-based racing only took hold in the
+// 1950s, so that angle had to be relaxed when it met the 1940s (lemans, 2026-12-31).
+// One table for regions and angles alike, read through `fromDecade`.
 /** @type {Record<string, number>} */
-const FROM_DECADE = { 'South Korea': 3, [NOT_KNOWN_FOR_CARS]: 3 };
+const FROM_DECADE = { 'South Korea': 3, [NOT_KNOWN_FOR_CARS]: 3, [HOMOLOGATION]: 3 };
 /** @param {string} hint @returns {number} */
 const fromDecade = hint => FROM_DECADE[hint] ?? 0;
 const ANGLES = [
-  'a homologation special built only to make a race car legal',
+  HOMOLOGATION,
   'an underdog that beat the favorites',
   'a one-off or tiny-production car most enthusiasts have never heard of',
   'a record breaker: speed, endurance, sales, or auction price',
@@ -150,8 +153,9 @@ const [lo, hi] = DECADE_RANGE[cls] ?? [0, DECADES.length - 1];
 const decade = pickWeighted(DECADES.slice(lo, hi + 1), relaxedDecades);
 const decadeIndex = DECADES.indexOf(decade);
 const placeBound = CLASS_REGIONS[cls];
-const tooEarly = decadeIndex < fromDecade(NOT_KNOWN_FOR_CARS);
-const angle = pickWeighted(placeBound || tooEarly ? ANGLES.filter(a => a !== NOT_KNOWN_FOR_CARS) : ANGLES, relaxed);
+// angles FROM_DECADE keeps out of this decade (a place-bound class also never draws NOT_KNOWN_FOR_CARS)
+const tooEarlyAngles = ANGLES.filter(a => fromDecade(a) > decadeIndex && !(placeBound && a === NOT_KNOWN_FOR_CARS));
+const angle = pickWeighted(ANGLES.filter(a => fromDecade(a) <= decadeIndex && !(placeBound && a === NOT_KNOWN_FOR_CARS)), relaxed);
 const regions = (placeBound ?? REGIONS).filter(r => fromDecade(r) <= decadeIndex);
 const region = angle === NOT_KNOWN_FOR_CARS ? UNEXPECTED : pickWeighted(regions.length ? regions : placeBound ?? REGIONS, relaxedRegions);
 const label = LABEL[cls].toLowerCase();
@@ -170,8 +174,10 @@ const relaxedNote = (down, hint) => {
 const skipNote = (hint, why) => `"${hint}" skipped ${why}`;
 /** The ` (a; b)` tail a brief line gets for its skip notes, or nothing. @param {string[]} notes */
 const skipTail = notes => notes.length ? ` (${notes.join('; ')})` : '';
-const angleSkipped = placeBound ? [skipNote(NOT_KNOWN_FOR_CARS, `for ${cls}, a class tied to a place`)]
-  : tooEarly ? [skipNote(NOT_KNOWN_FOR_CARS, `before the ${DECADES[fromDecade(NOT_KNOWN_FOR_CARS)]}`)] : [];
+const angleSkipped = [
+  ...(placeBound ? [skipNote(NOT_KNOWN_FOR_CARS, `for ${cls}, a class tied to a place`)] : []),
+  ...tooEarlyAngles.map(a => skipNote(a, `before the ${DECADES[fromDecade(a)]}`)),
+];
 
 // the regions FROM_DECADE kept out of this roll, named on the brief so a run knows why one never
 // shows (only when the region was drawn from the list, not named by the angle)
